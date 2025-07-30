@@ -2,7 +2,7 @@ import { Context, Telegraf } from "telegraf";
 import {config} from "dotenv";
 
 import nodeCron, {ScheduledTask} from "node-cron";
-import { createReminder } from "./src/utilities/commands/createReminder.command";
+// import { createReminder } from "./src/utilities/commands/createReminder.command";
 
 const activeCronJobs = new Map<string , ScheduledTask>
 
@@ -21,7 +21,7 @@ bot?.command("start", (ctx: Context) => {
 
 bot.command("remindMe", (ctx: Context) => {
 
-    createReminder(bot,ctx)
+    // createReminder(bot,ctx)
 
 
 })

@@ -16,7 +16,7 @@ const connectionString: string = mongoUri ?? "";
 
 mongoose.connect(connectionString?.replace("<password>", password), {
 
-    dbName: "AI-Assistant"
+    dbName: "AI-Assistant",
 
 })
 
