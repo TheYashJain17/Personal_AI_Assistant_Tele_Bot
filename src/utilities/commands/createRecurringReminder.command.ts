@@ -62,15 +62,13 @@ const extractTextFromSchedule = (text: string): string | null => {
 
 
 
-export const createRecurringReminder = async (bot: Telegraf, ctx: Context): Promise<void> => {
+export const createRecurringReminder = async (ctx: Context): Promise<void> => {
 
   try {
 
     ctx?.reply("Please Provide Subject And Recurring Time");
 
-    bot.on("text", (integratedCtx: Context) => {
-
-      const text: string = integratedCtx.text as string;
+      const text: string = ctx.text as string;
       console.log("The text i am recieving for recurring schedule is", text);
 
       const schedule = extractRecurrenceTimeSchedule(text);
@@ -79,27 +77,30 @@ export const createRecurringReminder = async (bot: Telegraf, ctx: Context): Prom
 
       if (!schedule) {
 
-        integratedCtx?.reply("Please Provide Valid Recurrence Time");
+        ctx?.reply("Please Provide Valid Recurrence Time");
         return;
 
       }
 
       if(!parsedText){
 
-        integratedCtx?.reply("Please Provide Valid Reminder Text");
+        ctx?.reply("Please Provide Valid Reminder Text");
         return;
 
       }
 
-      integratedCtx?.reply("Okay Sir I Have Scheduled Your Reminder");
+      ctx?.reply("Okay Sir I Have Scheduled Your Reminder");
 
       nodeCron.schedule(schedule, () => {
 
-        integratedCtx?.reply(`Sir Its Reminder For: ${parsedText}`);
+        ctx?.reply(`Sir Its Reminder For: ${parsedText}`);
         
       })
 
-    })
+          return;
+
+
+
 
 
   } catch (error) {

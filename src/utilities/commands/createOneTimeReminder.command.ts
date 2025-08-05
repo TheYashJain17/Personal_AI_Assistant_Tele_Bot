@@ -32,36 +32,33 @@ const _extractText = (message: string): string | null => {
 
 }
 
-export const createOneTimeReminder = async (bot: Telegraf, ctx: Context): Promise<void> => {
+export const createOneTimeReminder = async (ctx: Context): Promise<void> => {
 
     try {
 
         ctx.reply("Please Provide Time and Subject For Reminder");
 
-        bot.on("text", (ctx: Context) => {
-
-            const message = ctx.text;
-            const now = new Date();
+        const message = ctx.text;
+        const now = new Date();
 
 
-            const extractedText = _extractText(message as string);
-            const formattedTime = chrono.parseDate(message as string, now) as Date;
+        const extractedText = _extractText(message as string);
+        const formattedTime = chrono.parseDate(message as string, now) as Date;
 
-            if (formattedTime && extractedText) {
+        if (formattedTime && extractedText) {
 
-                ctx.reply("Okay Sir I Have Scheduled Your Reminder");
+            ctx.reply("Okay Sir I Have Scheduled Your Reminder");
 
-                nodeSchedule.scheduleJob(formattedTime, () => {
+            nodeSchedule.scheduleJob(formattedTime, () => {
 
-                    console.log("Its Working Fine");
+                console.log("Its Working Fine");
 
-                    ctx?.reply(`Sir Its Time For: ${extractedText}`);
+                ctx?.reply(`Sir Its Time For: ${extractedText}`);
 
-                })
-            }
+            })
+        }
 
-        })
-
+        return;
 
 
 

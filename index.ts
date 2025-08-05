@@ -4,9 +4,8 @@ import {config} from "dotenv";
 import nodeCron, {ScheduledTask} from "node-cron";
 import { createOneTimeReminder } from "./src/utilities/commands/createOneTimeReminder.command";
 import { createRecurringReminder } from "./src/utilities/commands/createRecurringReminder.command";
-// import { createReminder } from "./src/utilities/commands/createReminder.command";
+import userInputHandler from "./src/utilities/handlers/userInput.handler";
 
-const activeCronJobs = new Map<string , ScheduledTask>
 
 config();
 
@@ -21,19 +20,7 @@ bot?.command("start", (ctx: Context) => {
 
 })
 
-bot.command("remindMe", (ctx: Context) => {
-
-   createOneTimeReminder(bot, ctx);
-
-
-})
-
-bot.command("remindMeAgain", (ctx: Context) => {
-
-   createRecurringReminder(bot, ctx);
-
-
-})
+userInputHandler(bot);
 
 
 bot.launch();
