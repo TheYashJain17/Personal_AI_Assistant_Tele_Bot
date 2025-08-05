@@ -16,3 +16,11 @@ export interface UserSchema extends Document{
 
 
 }
+
+export interface OneTimeReminder extends Document{
+
+    tele_id: string;
+    reminder_message: string;
+    reminder_time: string;
+
+}
