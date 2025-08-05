@@ -1,7 +1,7 @@
 import { model, Schema } from "mongoose";
-import { OneTimeReminder } from "../types/types";
+import { OneTimeReminderSchema } from "../types/types";
 
-const oneTimeReminder = new Schema<OneTimeReminder>({
+const oneTimeReminder = new Schema<OneTimeReminderSchema>({
 
     tele_id: {
 
@@ -26,6 +26,6 @@ const oneTimeReminder = new Schema<OneTimeReminder>({
 }, {timestamps: true});
 
 
-const OneTimeReminder = model<OneTimeReminder>("onetimereminder", oneTimeReminder);
+const OneTimeReminder = model<OneTimeReminderSchema>("onetimereminder", oneTimeReminder);
 
 export default OneTimeReminder;
