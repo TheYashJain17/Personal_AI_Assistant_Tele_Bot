@@ -1,15 +1,17 @@
-import { Context, Telegraf } from "telegraf";
-import {config} from "dotenv";
+import { config } from "dotenv";
+import { Context, Middleware, Scenes, session, Telegraf } from "telegraf";
 
-import nodeCron, {ScheduledTask} from "node-cron";
-import { createOneTimeReminder } from "./src/utilities/commands/createOneTimeReminder.command";
-import { createRecurringReminder } from "./src/utilities/commands/createRecurringReminder.command";
 import userInputHandler from "./src/utilities/handlers/userInput.handler";
+import createOneTimeReminderWizard from "./src/utilities/commands/createOneTimeReminder.command";
 
 
 config();
 
 const bot = new Telegraf(process.env.TELEGRAM_BOT_API as string);
+const stage = new Scenes.Stage([createOneTimeReminderWizard]);
+
+bot.use(session());
+bot.use(stage.middleware() as unknown as Middleware<Context>);
 
 bot?.command("start", (ctx: Context) => {
 

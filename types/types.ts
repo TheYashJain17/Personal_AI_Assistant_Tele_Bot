@@ -1,4 +1,5 @@
 import {Document} from "mongoose";
+import { Scenes } from "telegraf";
 
 export enum Role{
 
@@ -33,3 +34,14 @@ export interface RecurringReminderSchema extends Document{
     reminder_time: string;
 
 }
+
+
+interface CreateOneTimeReminder extends Scenes.WizardSessionData{
+
+    command: string;
+
+} 
+
+
+
+export interface CreateOneTimeReminderContext extends Scenes.WizardContext<CreateOneTimeReminder>{};
