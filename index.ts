@@ -1,9 +1,10 @@
 import { config } from "dotenv";
 import { Context, Middleware, Scenes, session, Telegraf } from "telegraf";
 
-import userInputHandler from "./src/utils/utilities/handlers/userInput.handler";
-import createOneTimeReminderWizard from "./src/utils/utilities/commands/createOneTimeReminder.command";
-import createRecurringReminderWizard from "./src/utils/utilities/commands/createRecurringReminder.command";
+import createOneTimeReminderWizard from "./src/utilities/commands/createOneTimeReminder.command";
+import createRecurringReminderWizard from "./src/utilities/commands/createRecurringReminder.command";
+import userInputHandler from "./src/utilities/handlers/userInput.handler";
+
 
 
 config();
