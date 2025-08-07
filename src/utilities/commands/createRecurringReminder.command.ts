@@ -1,10 +1,11 @@
 import nodeCron from "node-cron";
-import { Context, Telegraf } from "telegraf";
+import { Context, Scenes, Telegraf } from "telegraf";
 import * as chrono from "chrono-node";
 import compromise from "compromise";
+import { CreateRecurringReminderContext } from "../../../types/types";
 
 const extractRecurrenceTimeSchedule = (text: string): string | null => {
-  const minutesMatch = text.match(/(?:after\s+)?every\s+(\d+)\s*(min|minute|minutes)/i);
+  const minutesMatch = text?.toLowerCase().match(/(?:after\s+)?every\s+(\d+)\s*(min|minute|minutes)/i);
   if (minutesMatch) {
     const mins = minutesMatch[1];
     return `*/${mins} * * * *`;
@@ -62,52 +63,110 @@ const extractTextFromSchedule = (text: string): string | null => {
 
 
 
-export const createRecurringReminder = async (ctx: Context): Promise<void> => {
+// const createRecurringReminder = async (ctx: Context): Promise<void> => {
 
-  try {
+//   try {
 
-    ctx?.reply("Please Provide Subject And Recurring Time");
+//     ctx?.reply("Please Provide Subject And Recurring Time");
 
-      const text: string = ctx.text as string;
-      console.log("The text i am recieving for recurring schedule is", text);
+//       const text: string = ctx.text as string;
+//       console.log("The text i am recieving for recurring schedule is", text);
 
-      const schedule = extractRecurrenceTimeSchedule(text);
-      const parsedText = extractTextFromSchedule(text);
-      console.log("The schedule we are getting is", schedule);
+//       const schedule = extractRecurrenceTimeSchedule(text);
+//       const parsedText = extractTextFromSchedule(text);
+//       console.log("The schedule we are getting is", schedule);
 
-      if (!schedule) {
+//       if (!schedule) {
 
-        ctx?.reply("Please Provide Valid Recurrence Time");
-        return;
+//         ctx?.reply("Please Provide Valid Recurrence Time");
+//         return;
 
-      }
+//       }
 
-      if(!parsedText){
+//       if(!parsedText){
 
-        ctx?.reply("Please Provide Valid Reminder Text");
-        return;
+//         ctx?.reply("Please Provide Valid Reminder Text");
+//         return;
 
-      }
+//       }
 
-      ctx?.reply("Okay Sir I Have Scheduled Your Reminder");
+//       ctx?.reply("Okay Sir I Have Scheduled Your Reminder");
 
-      nodeCron.schedule(schedule, () => {
+//       nodeCron.schedule(schedule, () => {
 
-        ctx?.reply(`Sir Its Reminder For: ${parsedText}`);
+//         ctx?.reply(`Sir Its Reminder For: ${parsedText}`);
         
-      })
+//       })
 
-          return;
-
-
+//           return;
 
 
 
-  } catch (error) {
 
-    console.log(error);
+
+//   } catch (error) {
+
+//     console.log(error);
+
+//   }
+
+
+// }
+
+
+const createRecurringReminderWizard = new Scenes.WizardScene<CreateRecurringReminderContext>(
+
+  "createrecurringreminder-wizard",
+
+  async(ctx:CreateRecurringReminderContext) => {
+
+    ctx?.reply("Sir, Please Provide Time and Subject For Reminder");
+    return ctx.wizard.next();
+
+  },
+
+  async(ctx: any) => {
+
+    console.log("the text i am getting is", ctx.message!.text)
+
+    ctx.wizard.state.command = ctx.message!.text;
+
+    const {command} = ctx.wizard.state;
+
+    console.log("the text we are getting in recurring reminder is", command);
+
+    const extractedText = extractTextFromSchedule(command);
+    const extractedTime = extractRecurrenceTimeSchedule(command);
+
+    if(!extractedText){
+
+        ctx.reply("Sir, Reminder Text Is Missing");
+        return;
+
+    }
+
+    if(!extractedTime){
+
+      ctx.reply("Sir, Reminder Time Is Missing");
+      return;
+
+    }
+
+    ctx?.reply("Okay Sir I Have Scheduled Your Reminder");
+
+    nodeCron.schedule(extractedTime, () => {
+
+      ctx?.reply(`Sir Its Reminder For ${extractedText}`);
+
+
+    })
+
+    return ctx.scene.leave();
 
   }
 
 
-}
+)
+
+
+export default createRecurringReminderWizard;

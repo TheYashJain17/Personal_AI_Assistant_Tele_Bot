@@ -1,6 +1,6 @@
 import { Context, Scenes, Telegraf } from "telegraf";
 // import { createOneTimeReminder } from "../commands/createOneTimeReminder.command";
-import { createRecurringReminder } from "../commands/createRecurringReminder.command";
+// import { createRecurringReminder } from "../commands/createRecurringReminder.command";
 import { WizardContext } from "telegraf/typings/scenes";
 
 const userInputHandler = async(bot: Telegraf): Promise<void> => {
@@ -18,7 +18,7 @@ const userInputHandler = async(bot: Telegraf): Promise<void> => {
 
         }else{
 
-            createRecurringReminder(ctx);
+            await (ctx as WizardContext).scene.enter("createrecurringreminder-wizard");
             return;
 
         }

@@ -1,6 +1,6 @@
 import * as chrono from "chrono-node";
 import nodeSchedule from "node-schedule";
-import { Context , Scenes} from "telegraf";
+import { Scenes} from "telegraf";
 import { CreateOneTimeReminderContext } from "../../../types/types";
 
 
@@ -97,14 +97,19 @@ const createOneTimeReminderWizard = new Scenes.WizardScene<CreateOneTimeReminder
         const extractedText = _extractText(command);
         const extractedTime = chrono.parseDate(command as string , now);
 
-        if(!extractedText || !extractedTime){
+        if(!extractedText){
 
-            ctx.reply("Sir, Reminder Text Or Time Is Missing");
+            ctx.reply("Sir, Reminder Text Is Missing");
             return;
 
         }
 
-        console.log("is it reaching line 107");
+        if(!extractedTime){
+
+            ctx.reply("Sir, Reminder Time Is Missing");
+            return;
+
+        }
 
         ctx?.reply("Sir, I Have Scheduled Your Reminder");
 

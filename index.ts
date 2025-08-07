@@ -3,12 +3,13 @@ import { Context, Middleware, Scenes, session, Telegraf } from "telegraf";
 
 import userInputHandler from "./src/utilities/handlers/userInput.handler";
 import createOneTimeReminderWizard from "./src/utilities/commands/createOneTimeReminder.command";
+import createRecurringReminderWizard from "./src/utilities/commands/createRecurringReminder.command";
 
 
 config();
 
 const bot = new Telegraf(process.env.TELEGRAM_BOT_API as string);
-const stage = new Scenes.Stage([createOneTimeReminderWizard]);
+const stage = new Scenes.Stage([createOneTimeReminderWizard, createRecurringReminderWizard]);
 
 bot.use(session());
 bot.use(stage.middleware() as unknown as Middleware<Context>);
