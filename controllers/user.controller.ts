@@ -1,4 +1,3 @@
-import {Request, Response} from "express";
 import User from "../modelsAndSchemas.ts/user.model";
 import { UserSchema } from "../types/types";
 
@@ -15,6 +14,12 @@ export const addUserToDB = async(first_name: string, username: string, tele_id: 
         const user: UserSchema = await User.create({first_name, username,tele_id}) as UserSchema;
 
         await user.save();
+
+        if(!user){
+
+            throw new Error("Failed To Add User To DB");
+
+        }
 
         return user;
 

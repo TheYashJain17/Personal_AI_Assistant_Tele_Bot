@@ -14,6 +14,12 @@ export const addOneTimeReminderToDB = async(tele_id: string, reminder_message: s
         const oneTimeReminder = await OneTimeReminder.create({tele_id,reminder_message,reminder_time});
 
         await oneTimeReminder?.save();
+        
+        if(!oneTimeReminder){
+
+            throw new Error("Failed To Add One time Reminder Into DB");
+
+        }
 
         return oneTimeReminder;
 
