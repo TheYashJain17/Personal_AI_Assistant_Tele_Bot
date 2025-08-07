@@ -1,7 +1,7 @@
 import * as chrono from "chrono-node";
 import nodeSchedule from "node-schedule";
 import { Scenes} from "telegraf";
-import { CreateOneTimeReminderContext } from "../../../types/types";
+import { CreateOneTimeReminderContext } from "../../../../types/types";
 
 
 

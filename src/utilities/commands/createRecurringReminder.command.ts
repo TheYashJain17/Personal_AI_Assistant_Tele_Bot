@@ -2,7 +2,7 @@ import nodeCron from "node-cron";
 import { Context, Scenes, Telegraf } from "telegraf";
 import * as chrono from "chrono-node";
 import compromise from "compromise";
-import { CreateRecurringReminderContext } from "../../../types/types";
+import { CreateRecurringReminderContext } from "../../../../types/types";
 
 const extractRecurrenceTimeSchedule = (text: string): string | null => {
   const minutesMatch = text?.toLowerCase().match(/(?:after\s+)?every\s+(\d+)\s*(min|minute|minutes)/i);
