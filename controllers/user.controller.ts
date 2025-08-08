@@ -11,15 +11,11 @@ export const addUserToDB = async(first_name: string, username: string, tele_id: 
 
         }
 
-        const user: UserSchema = await User.create({first_name, username,tele_id}) as UserSchema;
+        const user: UserSchema = await User.findOneAndUpdate({tele_id} , {$setOnInsert:{first_name, username, tele_id}}, {upsert: true, new: true}) as UserSchema;
 
         await user.save();
 
-        if(!user){
-
-            throw new Error("Failed To Add User To DB");
-
-        }
+        console.log("the user getting saved is", user);
 
         return user;
 

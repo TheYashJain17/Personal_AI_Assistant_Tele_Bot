@@ -14,11 +14,18 @@ if(!mongoUri || !userName || !password){
 const connectionString: string = mongoUri ?? "";
 
 
-mongoose.connect(connectionString?.replace("<password>", password), {
 
-    dbName: "AI-Assistant",
+const connectToDB = (): void => {
 
-})
 
-.then(() => console.log("MongoDB Connected Successfully"))
-.catch(() => console.log("Failed To Connect With MongoDb"))
+    mongoose.connect(connectionString?.replace("<password>", password), {
+        
+        dbName: "AI-Assistant",
+        
+    })
+    
+    .then(() => console.log("MongoDB Connected Successfully"))
+    .catch(() => console.log("Failed To Connect With MongoDb"))
+}
+
+export default connectToDB;

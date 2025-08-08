@@ -1,7 +1,8 @@
 import * as chrono from "chrono-node";
 import nodeSchedule from "node-schedule";
-import { Scenes} from "telegraf";
+import { Context, Scenes} from "telegraf";
 import { CreateOneTimeReminderContext } from "../../../types/types";
+import { addOneTimeReminderToDB } from "../../../controllers/onetimeReminder.controller";
 
 
 
@@ -112,7 +113,19 @@ const createOneTimeReminderWizard = new Scenes.WizardScene<CreateOneTimeReminder
 
         }
 
-        ctx?.reply("Sir, I Have Scheduled Your Reminder");
+       
+        const addedReminder = await addOneTimeReminderToDB(ctx.from?.id?.toString() as string, extractedText, extractedTime?.toString());
+
+        console.log("The added reminder is", addedReminder);
+
+        if(!addedReminder){
+
+            ctx.reply("Failed To Schedule The Reminder");
+            return;
+
+        }
+
+         ctx?.reply("Sir, I Have Scheduled Your Reminder");
 
         nodeSchedule.scheduleJob(extractedTime, () => {
 
