@@ -3,6 +3,7 @@ import { Context, Scenes, Telegraf } from "telegraf";
 import * as chrono from "chrono-node";
 import compromise from "compromise";
 import { CreateRecurringReminderContext } from "../../../types/types";
+import { addRecurringReminderToDB } from "../../../controllers/recurringReminder.controller";
 
 const extractRecurrenceTimeSchedule = (text: string): string | null => {
   const minutesMatch = text?.toLowerCase().match(/(?:after\s+)?every\s+(\d+)\s*(min|minute|minutes)/i);
@@ -150,6 +151,18 @@ const createRecurringReminderWizard = new Scenes.WizardScene<CreateRecurringRemi
       ctx.reply("Sir, Reminder Time Is Missing");
       return;
 
+    }
+
+    
+    const addedRecurringReminder = await addRecurringReminderToDB(ctx.from?.id?.toString() as string, extractedText, extractedTime);
+    
+    console.log("The added recurring reminder is", addedRecurringReminder);
+
+    if(!addedRecurringReminder){
+      
+      ctx.reply("Failed To Schedule Your Recurring Reminder");
+      return;
+      
     }
 
     ctx?.reply("Okay Sir I Have Scheduled Your Reminder");
