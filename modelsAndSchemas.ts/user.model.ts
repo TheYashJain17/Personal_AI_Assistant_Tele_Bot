@@ -1,4 +1,4 @@
-import { model, Schema } from "mongoose";
+import mongoose, { model, Schema } from "mongoose";
 import { Role, UserSchema } from "../types/types";
 
 
@@ -31,6 +31,18 @@ const userSchema = new Schema<UserSchema>({
         type: String,
         enum: Object.values(Role),
         default: Role.USER
+    },
+    oneTimeReminders: {
+
+        type: Schema.Types.ObjectId,
+        ref: "OneTimeReminder",
+
+    },
+    recurringReminders: {
+
+        type: Schema.Types.ObjectId,
+        ref: "RecurringReminder",
+
     }
 
 }, {timestamps: true});

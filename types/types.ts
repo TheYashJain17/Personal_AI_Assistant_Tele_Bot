@@ -1,4 +1,4 @@
-import {Document} from "mongoose";
+import mongoose, {Document} from "mongoose";
 import { Scenes } from "telegraf";
 
 export enum Role{
@@ -14,6 +14,8 @@ export interface UserSchema extends Document{
     tele_id: string;
     is_bot: boolean;
     role: Role;
+    oneTimeReminders?: mongoose.Types.ObjectId[],
+    recurringReminders?: mongoose.Types.ObjectId[], 
 
 
 }

@@ -1,4 +1,6 @@
+import mongoose from "mongoose";
 import OneTimeReminder from "../modelsAndSchemas.ts/oneTimeReminder.model";
+import User from "../modelsAndSchemas.ts/user.model";
 import { OneTimeReminderSchema } from "../types/types";
 
 export const addOneTimeReminderToDB = async(tele_id: string, reminder_message: string, reminder_time: string): Promise<OneTimeReminderSchema | void> => {
@@ -11,7 +13,7 @@ export const addOneTimeReminderToDB = async(tele_id: string, reminder_message: s
 
         }
 
-        const oneTimeReminder = await OneTimeReminder.create({tele_id,reminder_message,reminder_time});
+        const oneTimeReminder: OneTimeReminderSchema = await OneTimeReminder.create({tele_id,reminder_message,reminder_time}) as OneTimeReminderSchema;
 
         await oneTimeReminder?.save();
         
@@ -21,6 +23,20 @@ export const addOneTimeReminderToDB = async(tele_id: string, reminder_message: s
 
         }
 
+        const user = await User.findOne({tele_id});
+
+        if(!user){
+
+            throw new Error("User Doesnt Exist , Please Register Yourself First");
+
+        }
+
+        const newlyAddedOneTimeReminderId: mongoose.Types.ObjectId = oneTimeReminder?._id as mongoose.Types.ObjectId;
+
+        user.oneTimeReminders?.push(newlyAddedOneTimeReminderId);
+
+        await user.save();
+
         return oneTimeReminder;
 
 
@@ -29,6 +45,43 @@ export const addOneTimeReminderToDB = async(tele_id: string, reminder_message: s
         console.log(error);
 
         throw new Error(JSON.stringify(error));
+        
+    }
+
+}
+
+export const getAllOneTimeRemindersForAUser = async(tele_id: string): Promise<OneTimeReminderSchema[] | void> => {
+
+    try {
+
+        if(!tele_id){
+
+            throw new Error("Please Provide Tele Id of the user");
+
+        }
+
+        const existingUser = await User.findOne({tele_id}).populate("oneTimeReminders");
+
+        if(!existingUser){
+
+            throw new Error("User Doesnt Exist");
+
+        }
+
+        
+        if(!existingUser?.oneTimeReminders || existingUser?.oneTimeReminders?.length <= 0){
+            
+            throw new Error("There are no one time reminders of this user");
+            
+        }
+        const allOneTimeReminders: OneTimeReminderSchema[] = ( existingUser?.oneTimeReminders as unknown) as OneTimeReminderSchema[];
+
+        return allOneTimeReminders;
+
+        
+    } catch (error) {
+        
+        console.log(error);
         
     }
 
