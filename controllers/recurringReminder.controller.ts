@@ -1,3 +1,4 @@
+import mongoose from "mongoose";
 import RecurringReminder from "../modelsAndSchemas.ts/recurringReminder.model";
 import User from "../modelsAndSchemas.ts/user.model";
 import { RecurringReminderSchema } from "../types/types";
@@ -16,11 +17,24 @@ export const addRecurringReminderToDB = async(tele_id: string, reminder_message:
 
         await recurringReminder?.save();
 
+
         if(!recurringReminder){
 
             throw new Error("Failed To Add Recurring Reminder To DB");
 
         }
+
+        const user = await User.findOne({tele_id});
+
+           if(!user){
+
+            throw new Error("User Doesnt Exist , Please Register Yourself First");
+
+        }
+
+        user?.recurringReminders?.push(recurringReminder?._id as unknown as mongoose.Types.ObjectId);
+
+        await user?.save();
 
         return recurringReminder;
 
@@ -62,13 +76,15 @@ export const getAllRecurringReminders = async(tele_id: string):Promise<Recurring
 
         const allRecurringReminders: RecurringReminderSchema[] = (existingUser?.recurringReminders as unknown) as RecurringReminderSchema[];
 
+        console.log("all recurring reminders for a user are", allRecurringReminders);
+
         return allRecurringReminders;
 
     } catch (error) {
 
         console.log(error);
 
-        throw new Error(JSON.stringify(error));
+        // throw new Error(JSON.stringify(error));
         
     }
 

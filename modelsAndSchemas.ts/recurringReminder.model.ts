@@ -27,6 +27,6 @@ const recurringReminder = new Schema<RecurringReminderSchema>({
 }, {timestamps: true});
 
 
-const RecurringReminder = model<RecurringReminderSchema>("recurringreminder", recurringReminder);
+const RecurringReminder = model<RecurringReminderSchema>("RecurringReminder", recurringReminder); //the name we passed inside the model as parameter will be used in the ref thing in the user model not the variable inside which we are storing the model , kindly remember this
 
 export default RecurringReminder;

@@ -32,18 +32,18 @@ const userSchema = new Schema<UserSchema>({
         enum: Object.values(Role),
         default: Role.USER
     },
-    oneTimeReminders: {
+    oneTimeReminders: [{
 
         type: Schema.Types.ObjectId,
         ref: "OneTimeReminder",
 
-    },
-    recurringReminders: {
+    }],
+    recurringReminders: [{
 
         type: Schema.Types.ObjectId,
         ref: "RecurringReminder",
 
-    }
+    }]
 
 }, {timestamps: true});
 

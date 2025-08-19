@@ -26,6 +26,6 @@ const oneTimeReminder = new Schema<OneTimeReminderSchema>({
 }, {timestamps: true});
 
 
-const OneTimeReminder = model<OneTimeReminderSchema>("onetimereminder", oneTimeReminder);
+const OneTimeReminder = model<OneTimeReminderSchema>("OneTimeReminder", oneTimeReminder);//the name we passed inside the model as parameter will be used in the ref thing in the user model not the variable inside which we are storing the model , kindly remember this
 
 export default OneTimeReminder;
