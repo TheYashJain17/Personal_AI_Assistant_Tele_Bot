@@ -4,6 +4,7 @@ import { Context, Scenes, Telegraf } from "telegraf";
 import { WizardContext } from "telegraf/typings/scenes";
 import { getAllOneTimeRemindersForAUser } from "../../../controllers/onetimeReminder.controller";
 import { getAllRecurringReminders } from "../../../controllers/recurringReminder.controller";
+import getAllOneTimeRemindersForUser from "../commands/getAllOneTimeRemindersForUser.command";
 
 const userInputHandler = async(bot: Telegraf): Promise<void> => {
 
@@ -27,7 +28,7 @@ const userInputHandler = async(bot: Telegraf): Promise<void> => {
 
         }else if (userInput === "/getAllOneTimeReminders"){
 
-            await getAllOneTimeRemindersForAUser(userId?.toString() as string);
+            await getAllOneTimeRemindersForUser(ctx);
 
         }else if (userInput === "/getAllRecurringReminders"){
 

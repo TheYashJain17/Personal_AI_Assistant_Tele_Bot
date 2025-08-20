@@ -79,7 +79,7 @@ export const getAllOneTimeRemindersForAUser = async(tele_id: string): Promise<On
         const allOneTimeReminders: OneTimeReminderSchema[] = ( existingUser?.oneTimeReminders as unknown) as OneTimeReminderSchema[];
         
 
-        console.log("The one time reminders for a user are", allOneTimeReminders);
+        // console.log("The one time reminders for a user are", allOneTimeReminders);
 
         return allOneTimeReminders;
 
