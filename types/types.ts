@@ -25,6 +25,7 @@ export interface OneTimeReminderSchema extends Document{
     tele_id: string;
     reminder_message: string;
     reminder_time: string;
+    is_notified: boolean;
 
 }
 

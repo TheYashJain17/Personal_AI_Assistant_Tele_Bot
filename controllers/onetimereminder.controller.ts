@@ -91,3 +91,34 @@ export const getAllOneTimeRemindersForAUser = async(tele_id: string): Promise<On
     }
 
 }
+
+
+export const toggleOneTimeReminderStatus = async(id: string, status: boolean): Promise<void> => {
+
+    try {
+        
+        if(!id || !status){
+
+            throw new Error("Please Provide Both tele_id As Well As status");
+
+        }
+
+        const updatedOneTimeReminder = await OneTimeReminder.findOneAndUpdate({_id: id}, {is_notified: status}, {new: true});
+
+        if(!updatedOneTimeReminder){
+
+            throw new Error("Couldnt Find The Reminder");
+
+        }
+
+        await updatedOneTimeReminder?.save();
+
+    } catch (error) {
+
+        console.log(error);
+
+        throw new Error(JSON.stringify(error));
+        
+    }
+
+}

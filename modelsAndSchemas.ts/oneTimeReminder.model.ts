@@ -21,6 +21,12 @@ const oneTimeReminder = new Schema<OneTimeReminderSchema>({
         type: String,
         required: [true, "Please Provide Reminder Time"],
         
+    },
+    is_notified: {
+
+        type: Boolean,
+        default: false,
+
     }
 
 }, {timestamps: true});

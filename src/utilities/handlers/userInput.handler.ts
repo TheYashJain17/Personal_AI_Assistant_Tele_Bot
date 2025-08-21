@@ -6,6 +6,7 @@ import { getAllOneTimeRemindersForAUser } from "../../../controllers/onetimeRemi
 import { getAllRecurringReminders } from "../../../controllers/recurringReminder.controller";
 import getAllOneTimeRemindersForUser from "../commands/getAllOneTimeRemindersForUser.command";
 import getAllRecurringRemindersForUser from "../commands/getAllRecurringRemindersForUser.command";
+import getFilteredData from "../commands/checkingRawData";
 
 const userInputHandler = async(bot: Telegraf): Promise<void> => {
 
@@ -34,6 +35,10 @@ const userInputHandler = async(bot: Telegraf): Promise<void> => {
         }else if (userInput === "/getAllRecurringReminders"){
 
             await getAllRecurringRemindersForUser(ctx);
+
+        }else if (userInput === "/getData"){
+
+            await getFilteredData(ctx);
 
         }
 
