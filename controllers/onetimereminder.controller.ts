@@ -76,12 +76,13 @@ export const getAllOneTimeRemindersForAUser = async(tele_id: string): Promise<On
             throw new Error("There are no one time reminders of this user");
             
         }
-        const allOneTimeReminders: OneTimeReminderSchema[] = ( existingUser?.oneTimeReminders as unknown) as OneTimeReminderSchema[];
+        const allOneTimeReminders: OneTimeReminderSchema[] = ( existingUser?.oneTimeReminders) as unknown as OneTimeReminderSchema[];
         
+        const filteredOneTimeReminders = allOneTimeReminders?.filter((oneTimeReminder: OneTimeReminderSchema) => oneTimeReminder?.is_notified === false);
 
         // console.log("The one time reminders for a user are", allOneTimeReminders);
 
-        return allOneTimeReminders;
+        return filteredOneTimeReminders;
 
         
     } catch (error) {
