@@ -123,3 +123,34 @@ export const toggleOneTimeReminderStatus = async(id: string, status: boolean): P
     }
 
 }
+
+
+export const deleteOneTimeReminder = async(id: string): Promise<void | boolean> => {
+
+    try {
+        
+        if(!id){
+
+            throw new Error("Please Provide Id Of The Reminder");
+            
+        }
+
+        const deletedReminder = await OneTimeReminder.deleteOne({id});
+
+        if(!deletedReminder){
+
+            throw new Error("Failed To Delete The OneTime Reminder");
+
+        }
+
+        return true;
+
+    } catch (error) {
+
+        console.log(error);
+
+        throw error;
+        
+    }
+
+}
