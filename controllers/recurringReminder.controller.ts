@@ -100,13 +100,15 @@ export const deleteRecurringReminder = async(id: string): Promise<void | boolean
 
         }
 
-        const deletedReminder = await RecurringReminder.deleteOne({id});
+        const deletedReminder = await RecurringReminder.deleteOne({_id:id});
 
         if(!deletedReminder){
 
             throw new Error("Failed To Delete Recurring Reminder")
 
         }
+
+        console.log("The Deleted Recurring Reminder is", deletedReminder);
 
         return true
 

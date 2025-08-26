@@ -2,8 +2,8 @@ import { Context, Scenes, Telegraf } from "telegraf";
 // import { createOneTimeReminder } from "../commands/createOneTimeReminder.command";
 // import { createRecurringReminder } from "../commands/createRecurringReminder.command";
 import { WizardContext } from "telegraf/typings/scenes";
-import { getAllOneTimeRemindersForAUser } from "../../../controllers/onetimeReminder.controller";
-import { getAllRecurringReminders } from "../../../controllers/recurringReminder.controller";
+import { deleteOneTimeReminder, getAllOneTimeRemindersForAUser } from "../../../controllers/onetimeReminder.controller";
+import { deleteRecurringReminder, getAllRecurringReminders } from "../../../controllers/recurringReminder.controller";
 import getAllOneTimeRemindersForUser from "../commands/getAllOneTimeRemindersForUser.command";
 import getAllRecurringRemindersForUser from "../commands/getAllRecurringRemindersForUser.command";
 import getFilteredData from "../commands/checkingRawData";
@@ -39,6 +39,14 @@ const userInputHandler = async(bot: Telegraf): Promise<void> => {
         }else if (userInput === "/getData"){
 
             await getFilteredData(ctx);
+
+        } else if (userInput === "/deleteOneTimeReminder"){
+
+            await deleteOneTimeReminder("68a75d386e727195ef90d090");
+
+        } else if (userInput === "/deleteRecurringReminder"){
+
+            await deleteRecurringReminder("68a4895609afbffd1544d5e9")
 
         }
 

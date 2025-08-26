@@ -135,13 +135,15 @@ export const deleteOneTimeReminder = async(id: string): Promise<void | boolean> 
             
         }
 
-        const deletedReminder = await OneTimeReminder.deleteOne({id});
+        const deletedReminder = await OneTimeReminder.deleteOne({_id: id});
 
         if(!deletedReminder){
 
             throw new Error("Failed To Delete The OneTime Reminder");
 
         }
+
+        console.log("OneTime Reminder deleted successfully", deletedReminder);
 
         return true;
 
