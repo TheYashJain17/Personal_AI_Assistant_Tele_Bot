@@ -64,57 +64,6 @@ const extractTextFromSchedule = (text: string): string | null => {
 
 
 
-// const createRecurringReminder = async (ctx: Context): Promise<void> => {
-
-//   try {
-
-//     ctx?.reply("Please Provide Subject And Recurring Time");
-
-//       const text: string = ctx.text as string;
-//       console.log("The text i am recieving for recurring schedule is", text);
-
-//       const schedule = extractRecurrenceTimeSchedule(text);
-//       const parsedText = extractTextFromSchedule(text);
-//       console.log("The schedule we are getting is", schedule);
-
-//       if (!schedule) {
-
-//         ctx?.reply("Please Provide Valid Recurrence Time");
-//         return;
-
-//       }
-
-//       if(!parsedText){
-
-//         ctx?.reply("Please Provide Valid Reminder Text");
-//         return;
-
-//       }
-
-//       ctx?.reply("Okay Sir I Have Scheduled Your Reminder");
-
-//       nodeCron.schedule(schedule, () => {
-
-//         ctx?.reply(`Sir Its Reminder For: ${parsedText}`);
-        
-//       })
-
-//           return;
-
-
-
-
-
-//   } catch (error) {
-
-//     console.log(error);
-
-//   }
-
-
-// }
-
-
 const createRecurringReminderWizard = new Scenes.WizardScene<CreateRecurringReminderContext>(
 
   "createrecurringreminder-wizard",
@@ -138,6 +87,8 @@ const createRecurringReminderWizard = new Scenes.WizardScene<CreateRecurringRemi
 
     const extractedText = extractTextFromSchedule(command);
     const extractedTime = extractRecurrenceTimeSchedule(command);
+
+    console.log("The extracted time we are getting is", extractedTime)
 
     if(!extractedText){
 

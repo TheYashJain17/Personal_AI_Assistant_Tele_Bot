@@ -46,7 +46,8 @@ const userInputHandler = async(bot: Telegraf): Promise<void> => {
 
         } else if (userInput === "/deleteRecurringReminder"){
 
-            await deleteRecurringReminder("68a4895609afbffd1544d5e9")
+            await (ctx as WizardContext).scene.enter("deleteOneTimeReminder-wizard");
+            return;
 
         }
 

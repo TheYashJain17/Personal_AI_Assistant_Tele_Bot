@@ -51,8 +51,15 @@ interface CreateRecurringReminder extends Scenes.WizardSessionData{
 
 }
 
+interface DeleteOneTimeReminder extends Scenes.WizardSessionData{
+
+    reminder_message: string
+
+}
 
 
 export interface CreateOneTimeReminderContext extends Scenes.WizardContext<CreateOneTimeReminder>{};
 
 export interface CreateRecurringReminderContext extends Scenes.WizardContext<CreateRecurringReminder>{}
+
+export interface DeleteOneTimeReminderContext extends Scenes.WizardContext<DeleteOneTimeReminder>{}

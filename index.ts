@@ -8,13 +8,14 @@ import userInputHandler from "./src/utilities/handlers/userInput.handler";
 import connectToDB from "./connection/connection";
 import { addUserToDB } from "./controllers/user.controller";
 import { UserSchema } from "./types/types";
+import deleteOneTimeReminderWizard from "./src/utilities/commands/deleteOneTimeReminder.command";
 
 
 
 config();
 
 const bot = new Telegraf(process.env.TELEGRAM_BOT_API as string);
-const stage = new Scenes.Stage([createOneTimeReminderWizard, createRecurringReminderWizard]);
+const stage = new Scenes.Stage([createOneTimeReminderWizard, createRecurringReminderWizard, deleteOneTimeReminderWizard]);
 
 bot.use(session());
 bot.use(stage.middleware() as unknown as Middleware<Context>);
