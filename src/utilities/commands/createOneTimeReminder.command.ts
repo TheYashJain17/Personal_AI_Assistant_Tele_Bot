@@ -2,7 +2,7 @@ import * as chrono from "chrono-node";
 import nodeSchedule from "node-schedule";
 import { Context, Scenes} from "telegraf";
 import { CreateOneTimeReminderContext } from "../../../types/types";
-import { addOneTimeReminderToDB } from "../../../controllers/onetimeReminder.controller";
+import { addOneTimeReminderToDB, deleteOneTimeReminder } from "../../../controllers/onetimeReminder.controller";
 
 
 
@@ -127,9 +127,11 @@ const createOneTimeReminderWizard = new Scenes.WizardScene<CreateOneTimeReminder
 
          ctx?.reply("Sir, I Have Scheduled Your Reminder");
 
-        nodeSchedule.scheduleJob(extractedTime, () => {
+        nodeSchedule.scheduleJob(extractedTime, async() => {
 
             ctx?.reply(`Sir, Its Time For ${extractedText}`);
+
+            await deleteOneTimeReminder(extractedText);
 
         })
 

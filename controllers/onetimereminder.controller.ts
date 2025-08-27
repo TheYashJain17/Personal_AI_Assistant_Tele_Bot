@@ -2,6 +2,7 @@ import mongoose from "mongoose";
 import OneTimeReminder from "../modelsAndSchemas.ts/oneTimeReminder.model";
 import User from "../modelsAndSchemas.ts/user.model";
 import { OneTimeReminderSchema } from "../types/types";
+import nodeCron from "node-cron";
 
 export const addOneTimeReminderToDB = async(tele_id: string, reminder_message: string, reminder_time: string): Promise<OneTimeReminderSchema | void> => {
 
@@ -156,3 +157,4 @@ export const deleteOneTimeReminder = async(reminder_message: string): Promise<vo
     }
 
 }
+
