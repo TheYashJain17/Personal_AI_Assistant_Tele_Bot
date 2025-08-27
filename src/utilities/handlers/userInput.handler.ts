@@ -42,14 +42,15 @@ const userInputHandler = async(bot: Telegraf): Promise<void> => {
 
         } else if (userInput === "/deleteOneTimeReminder"){
 
-            await deleteOneTimeReminder("68a75d386e727195ef90d090");
-
-        } else if (userInput === "/deleteRecurringReminder"){
-
             await (ctx as WizardContext).scene.enter("deleteOneTimeReminder-wizard");
             return;
 
-        }
+        } else if (userInput === "/deleteRecurringReminder"){
+
+           await (ctx as WizardContext).scene.enter("deleteRecurringTimeReminder-wizard");
+           return;
+
+        } 
 
     })
 

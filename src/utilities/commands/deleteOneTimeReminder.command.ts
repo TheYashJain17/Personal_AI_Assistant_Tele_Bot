@@ -30,13 +30,12 @@ const deleteOneTimeReminderWizard = new Scenes.WizardScene<DeleteOneTimeReminder
             return;
 
 
-        }else{
+        }
 
             ctx.reply("Sir,Reminder has been deleted successfully");
             
-        }
         
-        return ctx.scene.leave();
+            return ctx.scene.leave();
         
 
     }

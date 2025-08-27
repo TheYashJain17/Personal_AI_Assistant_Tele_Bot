@@ -90,17 +90,17 @@ export const getAllRecurringReminders = async(tele_id: string):Promise<Recurring
 
 }
 
-export const deleteRecurringReminder = async(id: string): Promise<void | boolean> => {
+export const deleteRecurringReminder = async(reminder_message: string): Promise<void | number> => {
 
     try {
         
-        if(!id){
+        if(!reminder_message){
 
-            throw new Error("Please Provide Id Of The Recurring Reminder To Delete");
+            throw new Error("Please Provide Reminder Message Of The Recurring Reminder To Delete");
 
         }
 
-        const deletedReminder = await RecurringReminder.deleteOne({_id:id});
+        const deletedReminder = await RecurringReminder.deleteOne({reminder_message});
 
         if(!deletedReminder){
 
@@ -110,7 +110,7 @@ export const deleteRecurringReminder = async(id: string): Promise<void | boolean
 
         console.log("The Deleted Recurring Reminder is", deletedReminder);
 
-        return true
+        return deletedReminder?.deletedCount;
 
     } catch (error) {
 
