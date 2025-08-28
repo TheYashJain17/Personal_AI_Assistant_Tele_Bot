@@ -113,8 +113,10 @@ const createOneTimeReminderWizard = new Scenes.WizardScene<CreateOneTimeReminder
 
         }
 
+        const cleanedUpText = extractedText?.toString()?.trim();
+
        
-        const addedReminder = await addOneTimeReminderToDB(ctx.from?.id?.toString() as string, extractedText, extractedTime?.toString());
+        const addedReminder = await addOneTimeReminderToDB(ctx.from?.id?.toString() as string, cleanedUpText, extractedTime?.toString());
 
         console.log("The added reminder is", addedReminder);
 
@@ -129,9 +131,9 @@ const createOneTimeReminderWizard = new Scenes.WizardScene<CreateOneTimeReminder
 
         nodeSchedule.scheduleJob(extractedTime, async() => {
 
-            ctx?.reply(`Sir, Its Time For ${extractedText}`);
+            ctx?.reply(`Sir, Its Time For ${cleanedUpText}`);
 
-            await deleteOneTimeReminder(extractedText);
+            await deleteOneTimeReminder(cleanedUpText);
 
         })
 

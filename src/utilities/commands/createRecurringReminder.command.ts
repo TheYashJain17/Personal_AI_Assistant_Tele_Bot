@@ -105,7 +105,7 @@ const createRecurringReminderWizard = new Scenes.WizardScene<CreateRecurringRemi
     }
 
     
-    const addedRecurringReminder = await addRecurringReminderToDB(ctx.from?.id?.toString() as string, extractedText, extractedTime);
+    const addedRecurringReminder = await addRecurringReminderToDB(ctx.from?.id?.toString() as string, extractedText?.toString()?.trim(), extractedTime);
     
     console.log("The added recurring reminder is", addedRecurringReminder);
 

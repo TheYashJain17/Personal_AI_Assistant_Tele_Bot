@@ -9,13 +9,16 @@ import connectToDB from "./connection/connection";
 import { addUserToDB } from "./controllers/user.controller";
 import { UserSchema } from "./types/types";
 import deleteOneTimeReminderWizard from "./src/utilities/commands/deleteOneTimeReminder.command";
+import { getAllRecurringReminders } from "./controllers/recurringReminder.controller";
+import deleteRecurringReminderWizard from "./src/utilities/commands/deleteRecurringReminder";
 
 
 
 config();
 
 const bot = new Telegraf(process.env.TELEGRAM_BOT_API as string);
-const stage = new Scenes.Stage([createOneTimeReminderWizard, createRecurringReminderWizard, deleteOneTimeReminderWizard]);
+const stage = new Scenes.Stage([createOneTimeReminderWizard, createRecurringReminderWizard]);
+// const stage = new Scenes.Stage([deleteOneTimeReminderWizard, deleteRecurringReminderWizard]);
 
 bot.use(session());
 bot.use(stage.middleware() as unknown as Middleware<Context>);
@@ -23,10 +26,15 @@ bot.use(stage.middleware() as unknown as Middleware<Context>);
 bot?.command("start", async(ctx: Context) => {
 
     const commands: string[] = ["/remindMe", "/remindMeAgain"];
-
+    // const commands: string[] = ["/deleteOneTimeReminder", "/deleteRecurringReminder"];
+    
     console.log("the context we are getting is", ctx.from);
 
     const user: UserSchema = await addUserToDB(ctx.from?.first_name as string, ctx.from?.username as string , ctx.from?.id?.toString() as string) as UserSchema;
+
+    const allRecurringReminders = await getAllRecurringReminders(ctx?.from?.id?.toString() as string);
+
+    console.log("All recurring reminders are", allRecurringReminders);
 
     // console.log("The Registerred user is", user);
  

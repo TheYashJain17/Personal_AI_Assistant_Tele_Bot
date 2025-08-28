@@ -136,6 +136,8 @@ export const deleteOneTimeReminder = async(reminder_message: string): Promise<vo
             
         }
 
+        console.log("The one time reminder message i am getting is", reminder_message);
+
         const deletedReminder = await OneTimeReminder.deleteOne({reminder_message});
 
         if(!deletedReminder){
