@@ -76,7 +76,7 @@ export const getAllRecurringReminders = async(tele_id: string):Promise<Recurring
 
         const allRecurringReminders: RecurringReminderSchema[] = (existingUser?.recurringReminders as unknown) as RecurringReminderSchema[];
 
-        console.log("all recurring reminders for a user are", allRecurringReminders);
+        // console.log("all recurring reminders for a user are", allRecurringReminders);
 
         return allRecurringReminders;
 

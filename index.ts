@@ -11,6 +11,7 @@ import { UserSchema } from "./types/types";
 import deleteOneTimeReminderWizard from "./src/utilities/commands/deleteOneTimeReminder.command";
 import { getAllRecurringReminders } from "./controllers/recurringReminder.controller";
 import deleteRecurringReminderWizard from "./src/utilities/commands/deleteRecurringReminder";
+import { sceduleRecurringReminders } from "./src/utils/scheduleRecurringReminders";
 
 
 
@@ -35,6 +36,12 @@ bot?.command("start", async(ctx: Context) => {
     const allRecurringReminders = await getAllRecurringReminders(ctx?.from?.id?.toString() as string);
 
     console.log("All recurring reminders are", allRecurringReminders);
+
+    if(Array.isArray(allRecurringReminders) && allRecurringReminders?.length > 0 ){
+
+        await sceduleRecurringReminders(allRecurringReminders, ctx);
+
+    }
 
     // console.log("The Registerred user is", user);
  
