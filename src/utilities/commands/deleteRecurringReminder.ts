@@ -6,7 +6,7 @@ const deleteRecurringReminderWizard = new Scenes.WizardScene<DeleteRecurringTime
 
     "deleteRecurringTimeReminder-wizard",
 
-    async(ctx: DeleteRecurringTimeReminderContext) => {
+    async(ctx) => {
 
         ctx.reply("Sir,Please Provide The Reminder Message Of The Reminder You Want To Delete");
 

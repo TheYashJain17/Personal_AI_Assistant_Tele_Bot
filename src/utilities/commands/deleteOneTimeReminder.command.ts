@@ -6,7 +6,7 @@ const deleteOneTimeReminderWizard = new Scenes.WizardScene<DeleteOneTimeReminder
 
     "deleteOneTimeReminder-wizard",
 
-    async(ctx: DeleteOneTimeReminderContext) => {
+    async(ctx) => {
 
         ctx?.reply("Sir,Please Provide The Reminder Message Of Reminder You Want To Delete");
 

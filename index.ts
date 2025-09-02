@@ -17,7 +17,7 @@ import deleteRecurringReminderWizard from "./src/utilities/commands/deleteRecurr
 config();
 
 const bot = new Telegraf(process.env.TELEGRAM_BOT_API as string);
-const stage = new Scenes.Stage([createOneTimeReminderWizard, createRecurringReminderWizard]);
+const stage = new Scenes.Stage([createOneTimeReminderWizard, createRecurringReminderWizard, deleteOneTimeReminderWizard, deleteRecurringReminderWizard] as unknown as Scenes.BaseScene<Scenes.WizardContext<any>>[]) ;
 // const stage = new Scenes.Stage([deleteOneTimeReminderWizard, deleteRecurringReminderWizard]);
 
 bot.use(session());
@@ -25,7 +25,7 @@ bot.use(stage.middleware() as unknown as Middleware<Context>);
 
 bot?.command("start", async(ctx: Context) => {
 
-    const commands: string[] = ["/remindMe", "/remindMeAgain"];
+    const commands: string[] = ["/remindMe", "/remindMeAgain", "/deleteOneTimeReminder", "/deleteRecurringReminder"];
     // const commands: string[] = ["/deleteOneTimeReminder", "/deleteRecurringReminder"];
     
     console.log("the context we are getting is", ctx.from);

@@ -68,7 +68,7 @@ const createRecurringReminderWizard = new Scenes.WizardScene<CreateRecurringRemi
 
   "createrecurringreminder-wizard",
 
-  async(ctx:CreateRecurringReminderContext) => {
+  async(ctx) => {
 
     ctx?.reply("Sir, Please Provide Time and Subject For Reminder");
     return ctx.wizard.next();

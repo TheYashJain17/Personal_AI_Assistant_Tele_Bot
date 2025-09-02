@@ -80,7 +80,7 @@ const createOneTimeReminderWizard = new Scenes.WizardScene<CreateOneTimeReminder
     "createonetimereminder-wizard",
 
 
-    async(ctx: CreateOneTimeReminderContext) => {
+    async(ctx) => {
 
         ctx?.reply("Sir, Please Provide Time and Subject For Reminder");
         return ctx?.wizard?.next();
