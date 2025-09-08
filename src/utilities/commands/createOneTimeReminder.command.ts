@@ -129,9 +129,21 @@ const createOneTimeReminderWizard = new Scenes.WizardScene<CreateOneTimeReminder
 
          ctx?.reply("Sir, I Have Scheduled Your Reminder");
 
+         console.log("The extracted Time we are getting is", extractedTime);
+
         nodeSchedule.scheduleJob(extractedTime, async() => {
 
             ctx?.reply(`Sir, Its Time For ${cleanedUpText}`);
+
+            const currentTimeInMinutes = new Date().getMinutes();
+
+            const currentTime = new Date().getTime();
+
+            console.log("The current time in minutes is", currentTimeInMinutes);
+            console.log("The current time is", currentTime);
+
+
+
 
             await deleteOneTimeReminder(cleanedUpText);
 
