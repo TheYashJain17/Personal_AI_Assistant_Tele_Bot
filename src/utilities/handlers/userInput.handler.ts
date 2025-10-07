@@ -7,6 +7,7 @@ import { deleteRecurringReminder, getAllRecurringReminders } from "../../../cont
 import getAllOneTimeRemindersForUser from "../commands/getAllOneTimeRemindersForUser.command";
 import getAllRecurringRemindersForUser from "../commands/getAllRecurringRemindersForUser.command";
 import getFilteredData from "../commands/checkingRawData";
+import getAllClickUpTasksForUser from "../commands/getAllClickUpTasksForUser.command";
 
 const userInputHandler = async(bot: Telegraf): Promise<void> => {
 
@@ -50,7 +51,12 @@ const userInputHandler = async(bot: Telegraf): Promise<void> => {
            await (ctx as WizardContext).scene.enter("deleteRecurringTimeReminder-wizard");
            return;
 
-        } 
+        } else if (userInput === "/getMyClickupTasks"){
+
+            await getAllClickUpTasksForUser(ctx);
+            return;
+
+        }
 
     })
 

@@ -27,7 +27,7 @@ bot.use(stage.middleware() as unknown as Middleware<Context>);
 
 bot?.command("start", async(ctx: Context) => {
 
-    const commands: string[] = ["/remindMe", "/remindMeAgain", "/deleteOneTimeReminder", "/deleteRecurringReminder"];
+    const commands: string[] = ["/remindMe", "/remindMeAgain", "/deleteOneTimeReminder", "/deleteRecurringReminder", "/getMyClickupTasks"];
     // const commands: string[] = ["/deleteOneTimeReminder", "/deleteRecurringReminder"];
     
     console.log("the context we are getting is", ctx.from);
@@ -37,8 +37,6 @@ bot?.command("start", async(ctx: Context) => {
     const allRecurringReminders = await getAllRecurringReminders(ctx?.from?.id?.toString() as string);
 
     console.log("All recurring reminders are", allRecurringReminders);
-
-    await getClickUpTasks();
 
     if(Array.isArray(allRecurringReminders) && allRecurringReminders?.length > 0 ){
 

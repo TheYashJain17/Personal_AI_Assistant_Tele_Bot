@@ -1,7 +1,7 @@
 import axios from "axios";
 
 import { config } from "dotenv";
-import { ClickUpTask } from "../types/types";
+import { ClickupResponse, ClickUpTask } from "../types/types";
 
 import path from "path";
 import fs from "fs";
@@ -10,7 +10,7 @@ config();
 
 const { CLICKUP_API_KEY, CLICKUP_TEAM_ID } = process.env;
 
-export const getClickUpTasks = async (): Promise<void> => {
+export const getClickUpTasks = async (): Promise<ClickupResponse[] | void> => {
 
     try {
 
@@ -52,6 +52,10 @@ export const getClickUpTasks = async (): Promise<void> => {
 
                 }
 
+            }else{
+
+                return {}
+
             }
 
 
@@ -61,7 +65,7 @@ export const getClickUpTasks = async (): Promise<void> => {
 
 
 
-        console.log("The formatted data is", formattedData);
+        return formattedData as ClickupResponse[];
 
 
     } catch (error) {
