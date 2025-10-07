@@ -1,0 +1,75 @@
+import axios from "axios";
+
+import { config } from "dotenv";
+import { ClickUpTask } from "../types/types";
+
+import path from "path";
+import fs from "fs";
+
+config();
+
+const { CLICKUP_API_KEY, CLICKUP_TEAM_ID } = process.env;
+
+export const getClickUpTasks = async (): Promise<void> => {
+
+    try {
+
+        const allClickUpTasks = await axios.get(`https://api.clickup.com/api/v2/team/${CLICKUP_TEAM_ID}/task`, { headers: { "Authorization": `${CLICKUP_API_KEY}` } });
+
+        const clickupTasksData = allClickUpTasks?.data?.tasks as ClickUpTask[];
+
+
+        // const filePath = path.join(__dirname, "clickuptask.json");
+
+        // fs.writeFileSync(filePath, JSON.stringify(clickupTasksData, null, 2), "utf-8");
+
+        const formattedData = clickupTasksData?.map((task: ClickUpTask) => {
+
+            // console.log("The assignees we are getting are", task.assignees);
+
+            const personalisedTasks = task?.assignees?.filter((assginee) => assginee?.username?.toLowerCase().includes("yash"));
+
+            if (personalisedTasks && personalisedTasks?.length > 0) {
+
+                // console.log("The personalised tasks i am getting is", personalisedTasks);
+
+                return {
+
+                    project: task?.project,
+                    taskname: task?.name,
+                    assignees: task.assignees?.map((assignee) => (
+
+                        {
+
+                            assgineeName: assignee?.username,
+                            assigneeEmail: assignee?.email
+
+                        }
+
+                    )),
+                    creator: task?.creator,
+
+
+                }
+
+            }
+
+
+
+        }).filter(Boolean)
+
+
+
+
+        console.log("The formatted data is", formattedData);
+
+
+    } catch (error) {
+
+        console.log(error);
+
+        throw error;
+
+    }
+
+}

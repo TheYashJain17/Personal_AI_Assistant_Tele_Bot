@@ -1,0 +1,4274 @@
+[
+  {
+    "id": "86d05871f",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Backend - Currency Conversion",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "p90164146659_DCnaeiSB",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908719.01256572000000000000000000000000",
+    "date_created": "1756643662767",
+    "date_updated": "1756643827899",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 95068903,
+      "username": "Harsh Chaurasia",
+      "color": "#1090e0",
+      "email": "harsh.chaurasia@block-synergy.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 95068903,
+        "username": "Harsh Chaurasia",
+        "color": "#1090e0",
+        "initials": "HC",
+        "email": "harsh.chaurasia@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 95068903,
+        "username": "Harsh Chaurasia",
+        "color": "#1090e0",
+        "initials": "HC",
+        "email": "harsh.chaurasia@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": {
+      "color": "#f8ae00",
+      "id": "2",
+      "orderindex": "2",
+      "priority": "high"
+    },
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86d05871f",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901610426301",
+      "name": "Banking Platform",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86d03qf1p",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "In finance details , financier should be able to see the credit score of both supplier and buyer",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "p90164146659_DCnaeiSB",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908730.00000000000000000000000000000000",
+    "date_created": "1756206317433",
+    "date_updated": "1756206320950",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 95068905,
+      "username": "Yash Jain",
+      "color": "#b388ff",
+      "email": "yash.jain@block-synergy.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 95068905,
+        "username": "Yash Jain",
+        "color": "#b388ff",
+        "initials": "YJ",
+        "email": "yash.jain@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 95068905,
+        "username": "Yash Jain",
+        "color": "#b388ff",
+        "initials": "YJ",
+        "email": "yash.jain@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86d03qf1p",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609809150",
+      "name": "Invoice Financing",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86d03auz5",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "The amount we are getting in the invoice should only be limited to 2 decimals not more Than that",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "p90164146659_DCnaeiSB",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908729.00000000000000000000000000000000",
+    "date_created": "1756134277267",
+    "date_updated": "1756134281461",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 95068905,
+      "username": "Yash Jain",
+      "color": "#b388ff",
+      "email": "yash.jain@block-synergy.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 95068907,
+        "username": "Dhiraj Kumar",
+        "color": null,
+        "initials": "DK",
+        "email": "dhiraj.kumar@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 95068907,
+        "username": "Dhiraj Kumar",
+        "color": null,
+        "initials": "DK",
+        "email": "dhiraj.kumar@block-synergy.com",
+        "profilePicture": null
+      },
+      {
+        "id": 95068905,
+        "username": "Yash Jain",
+        "color": "#b388ff",
+        "initials": "YJ",
+        "email": "yash.jain@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86d03auz5",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609809150",
+      "name": "Invoice Financing",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86d03auv4",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Convert the time getting in submitted_at in finance as per the timezone of the user",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "p90164146659_DCnaeiSB",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908728.00000000000000000000000000000000",
+    "date_created": "1756134259249",
+    "date_updated": "1756134263068",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 95068905,
+      "username": "Yash Jain",
+      "color": "#b388ff",
+      "email": "yash.jain@block-synergy.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 95068905,
+        "username": "Yash Jain",
+        "color": "#b388ff",
+        "initials": "YJ",
+        "email": "yash.jain@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 95068905,
+        "username": "Yash Jain",
+        "color": "#b388ff",
+        "initials": "YJ",
+        "email": "yash.jain@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86d03auv4",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609809150",
+      "name": "Invoice Financing",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86d03aup5",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "The hash which is getting updated in the invoice , it should be an array of string storing every hash from the very beginning to fetch/track the history of the invoice :- Dheeraj And Me Also",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "p90164146659_DCnaeiSB",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908727.00000000000000000000000000000000",
+    "date_created": "1756134235526",
+    "date_updated": "1756134240069",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 95068905,
+      "username": "Yash Jain",
+      "color": "#b388ff",
+      "email": "yash.jain@block-synergy.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 95068905,
+        "username": "Yash Jain",
+        "color": "#b388ff",
+        "initials": "YJ",
+        "email": "yash.jain@block-synergy.com",
+        "profilePicture": null
+      },
+      {
+        "id": 95068907,
+        "username": "Dhiraj Kumar",
+        "color": null,
+        "initials": "DK",
+        "email": "dhiraj.kumar@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 95068907,
+        "username": "Dhiraj Kumar",
+        "color": null,
+        "initials": "DK",
+        "email": "dhiraj.kumar@block-synergy.com",
+        "profilePicture": null
+      },
+      {
+        "id": 95068905,
+        "username": "Yash Jain",
+        "color": "#b388ff",
+        "initials": "YJ",
+        "email": "yash.jain@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86d03aup5",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609809150",
+      "name": "Invoice Financing",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86d03augw",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Make sure the messages are according to the person sending it , like if the supplier is sending then the message sent by supplier should be seen at right side , rest of the messages should be at left and this should be for every role",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "p90164146659_DCnaeiSB",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908726.00000000000000000000000000000000",
+    "date_created": "1756134209250",
+    "date_updated": "1756134217085",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 95068905,
+      "username": "Yash Jain",
+      "color": "#b388ff",
+      "email": "yash.jain@block-synergy.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 95068905,
+        "username": "Yash Jain",
+        "color": "#b388ff",
+        "initials": "YJ",
+        "email": "yash.jain@block-synergy.com",
+        "profilePicture": null
+      },
+      {
+        "id": 95068907,
+        "username": "Dhiraj Kumar",
+        "color": null,
+        "initials": "DK",
+        "email": "dhiraj.kumar@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 95068907,
+        "username": "Dhiraj Kumar",
+        "color": null,
+        "initials": "DK",
+        "email": "dhiraj.kumar@block-synergy.com",
+        "profilePicture": null
+      },
+      {
+        "id": 95068905,
+        "username": "Yash Jain",
+        "color": "#b388ff",
+        "initials": "YJ",
+        "email": "yash.jain@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86d03augw",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609809150",
+      "name": "Invoice Financing",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czubtwm",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Internal Server error while getting bid by id",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "p90164146659_DCnaeiSB",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908720.00000000000000000000000000000000",
+    "date_created": "1753794654539",
+    "date_updated": "1753794657333",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 95068905,
+      "username": "Yash Jain",
+      "color": "#b388ff",
+      "email": "yash.jain@block-synergy.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 95068907,
+        "username": "Dhiraj Kumar",
+        "color": null,
+        "initials": "DK",
+        "email": "dhiraj.kumar@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 95068905,
+        "username": "Yash Jain",
+        "color": "#b388ff",
+        "initials": "YJ",
+        "email": "yash.jain@block-synergy.com",
+        "profilePicture": null
+      },
+      {
+        "id": 95068907,
+        "username": "Dhiraj Kumar",
+        "color": null,
+        "initials": "DK",
+        "email": "dhiraj.kumar@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czubtwm",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609809150",
+      "name": "Invoice Financing",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czubtv8",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "I saw error while doing mark as paid but then it was working fine",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "p90164146659_DCnaeiSB",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908719.00000000000000000000000000000000",
+    "date_created": "1753794640452",
+    "date_updated": "1753794644536",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 95068905,
+      "username": "Yash Jain",
+      "color": "#b388ff",
+      "email": "yash.jain@block-synergy.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 95068907,
+        "username": "Dhiraj Kumar",
+        "color": null,
+        "initials": "DK",
+        "email": "dhiraj.kumar@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 95068907,
+        "username": "Dhiraj Kumar",
+        "color": null,
+        "initials": "DK",
+        "email": "dhiraj.kumar@block-synergy.com",
+        "profilePicture": null
+      },
+      {
+        "id": 95068905,
+        "username": "Yash Jain",
+        "color": "#b388ff",
+        "initials": "YJ",
+        "email": "yash.jain@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czubtv8",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609809150",
+      "name": "Invoice Financing",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86cztbhg6",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "In Edit Dispute Details onChain , Resolve on chain Only Resolver",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "p90164146659_DCnaeiSB",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908711.00000000000000000000000000000000",
+    "date_created": "1753449331320",
+    "date_updated": "1753708698401",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 95068905,
+      "username": "Yash Jain",
+      "color": "#b388ff",
+      "email": "yash.jain@block-synergy.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 95068905,
+        "username": "Yash Jain",
+        "color": "#b388ff",
+        "initials": "YJ",
+        "email": "yash.jain@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 95068905,
+        "username": "Yash Jain",
+        "color": "#b388ff",
+        "initials": "YJ",
+        "email": "yash.jain@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86cztbhg6",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609809150",
+      "name": "Invoice Financing",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86cztbhbb",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "In Edit Dispute Details onChain, reopen dispute can only be accesed by Resolver",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "p90164146659_DCnaeiSB",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908710.00000000000000000000000000000000",
+    "date_created": "1753449286374",
+    "date_updated": "1753708691418",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 95068905,
+      "username": "Yash Jain",
+      "color": "#b388ff",
+      "email": "yash.jain@block-synergy.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 95068905,
+        "username": "Yash Jain",
+        "color": "#b388ff",
+        "initials": "YJ",
+        "email": "yash.jain@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 95068905,
+        "username": "Yash Jain",
+        "color": "#b388ff",
+        "initials": "YJ",
+        "email": "yash.jain@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86cztbhbb",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609809150",
+      "name": "Invoice Financing",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86cztbh9k",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "In Invoice details if the status of the invoice is submitted then submit button should not come",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "p90164146659_DCnaeiSB",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908709.00000000000000000000000000000000",
+    "date_created": "1753449264312",
+    "date_updated": "1753708683106",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 95068905,
+      "username": "Yash Jain",
+      "color": "#b388ff",
+      "email": "yash.jain@block-synergy.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 95068905,
+        "username": "Yash Jain",
+        "color": "#b388ff",
+        "initials": "YJ",
+        "email": "yash.jain@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 95068905,
+        "username": "Yash Jain",
+        "color": "#b388ff",
+        "initials": "YJ",
+        "email": "yash.jain@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86cztbh9k",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609809150",
+      "name": "Invoice Financing",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86cztbgwb",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Name should come instead of id in the invoice id details page",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "p90164146659_DCnaeiSB",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908699.00000000000000000000000000000000",
+    "date_created": "1753449149477",
+    "date_updated": "1753449180892",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 95068905,
+      "username": "Yash Jain",
+      "color": "#b388ff",
+      "email": "yash.jain@block-synergy.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 95068907,
+        "username": "Dhiraj Kumar",
+        "color": null,
+        "initials": "DK",
+        "email": "dhiraj.kumar@block-synergy.com",
+        "profilePicture": null
+      },
+      {
+        "id": 95068905,
+        "username": "Yash Jain",
+        "color": "#b388ff",
+        "initials": "YJ",
+        "email": "yash.jain@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 95068905,
+        "username": "Yash Jain",
+        "color": "#b388ff",
+        "initials": "YJ",
+        "email": "yash.jain@block-synergy.com",
+        "profilePicture": null
+      },
+      {
+        "id": 95068907,
+        "username": "Dhiraj Kumar",
+        "color": null,
+        "initials": "DK",
+        "email": "dhiraj.kumar@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86cztbgwb",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609809150",
+      "name": "Invoice Financing",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czt9pd1",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Website corrections",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "p90164146659_DCnaeiSB",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908682.00000000000000000000000000000000",
+    "date_created": "1753434821671",
+    "date_updated": "1753434821671",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 95068901,
+      "username": "Monali",
+      "color": "#0f9d9f",
+      "email": "monali.hoshing@block-synergy.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 95068904,
+        "username": "tarush balodhi",
+        "color": "#5d4037",
+        "initials": "TB",
+        "email": "tarush.balodhi@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 95068901,
+        "username": "Monali",
+        "color": "#0f9d9f",
+        "initials": "M",
+        "email": "monali.hoshing@block-synergy.com",
+        "profilePicture": null
+      },
+      {
+        "id": 95068904,
+        "username": "tarush balodhi",
+        "color": "#5d4037",
+        "initials": "TB",
+        "email": "tarush.balodhi@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czt9pd1",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901608982975",
+      "name": "Block Synergy Website Improvements",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czmq45p",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Website  Integration",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "p90164146659_DCnaeiSB",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908644.00000000000000000000000000000000",
+    "date_created": "1752478059426",
+    "date_updated": "1752478059426",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 95068901,
+      "username": "Monali",
+      "color": "#0f9d9f",
+      "email": "monali.hoshing@block-synergy.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 95068904,
+        "username": "tarush balodhi",
+        "color": "#5d4037",
+        "initials": "TB",
+        "email": "tarush.balodhi@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 95068901,
+        "username": "Monali",
+        "color": "#0f9d9f",
+        "initials": "M",
+        "email": "monali.hoshing@block-synergy.com",
+        "profilePicture": null
+      },
+      {
+        "id": 95068904,
+        "username": "tarush balodhi",
+        "color": "#5d4037",
+        "initials": "TB",
+        "email": "tarush.balodhi@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czmq45p",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901608982975",
+      "name": "Block Synergy Website Improvements",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czkfxbm",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Testing",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "p90164146659_DCnaeiSB",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908627.00000000000000000000000000000000",
+    "date_created": "1752120403037",
+    "date_updated": "1752120403037",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 95068912,
+      "username": "Dnyaneshwar Raut",
+      "color": "#455963",
+      "email": "dnyaneshwar.raut@block-synergy.com",
+      "profilePicture": null
+    },
+    "assignees": [],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 95068912,
+        "username": "Dnyaneshwar Raut",
+        "color": "#455963",
+        "initials": "DR",
+        "email": "dnyaneshwar.raut@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czkfxbm",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609774232",
+      "name": "Domino Integration TagItX",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czkfx1r",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Build connector",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "in progress",
+      "id": "p90164146659_g9uxhsQM",
+      "color": "#1090e0",
+      "type": "custom",
+      "orderindex": 1
+    },
+    "orderindex": "39908624.00009280000000000000000000000000",
+    "date_created": "1752120368406",
+    "date_updated": "1752120375676",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 95068912,
+      "username": "Dnyaneshwar Raut",
+      "color": "#455963",
+      "email": "dnyaneshwar.raut@block-synergy.com",
+      "profilePicture": null
+    },
+    "assignees": [],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 95068912,
+        "username": "Dnyaneshwar Raut",
+        "color": "#455963",
+        "initials": "DR",
+        "email": "dnyaneshwar.raut@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czkfx1r",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609774232",
+      "name": "Domino Integration TagItX",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czjqkee",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Clarify the requirements",
+    "text_content": "What data\nKinds?\nConnector",
+    "description": "What data\nKinds?\nConnector",
+    "status": {
+      "status": "in progress",
+      "id": "p90164146659_g9uxhsQM",
+      "color": "#1090e0",
+      "type": "custom",
+      "orderindex": 1
+    },
+    "orderindex": "39908625.00012710000000000000000000000000",
+    "date_created": "1751959563945",
+    "date_updated": "1752120383123",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 95068912,
+      "username": "Dnyaneshwar Raut",
+      "color": "#455963",
+      "email": "dnyaneshwar.raut@block-synergy.com",
+      "profilePicture": null
+    },
+    "assignees": [],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 95068912,
+        "username": "Dnyaneshwar Raut",
+        "color": "#455963",
+        "initials": "DR",
+        "email": "dnyaneshwar.raut@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czjqkee",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609774232",
+      "name": "Domino Integration TagItX",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czjqk9b",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Read the docs",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "in progress",
+      "id": "p90164146659_g9uxhsQM",
+      "color": "#1090e0",
+      "type": "custom",
+      "orderindex": 1
+    },
+    "orderindex": "39908621.00012510000000000000000000000000",
+    "date_created": "1751959551029",
+    "date_updated": "1752120350345",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 95068912,
+      "username": "Dnyaneshwar Raut",
+      "color": "#455963",
+      "email": "dnyaneshwar.raut@block-synergy.com",
+      "profilePicture": null
+    },
+    "assignees": [],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 95068912,
+        "username": "Dnyaneshwar Raut",
+        "color": "#455963",
+        "initials": "DR",
+        "email": "dnyaneshwar.raut@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czjqk9b",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609774232",
+      "name": "Domino Integration TagItX",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czjng4h",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Deployment Document",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "in progress",
+      "id": "p90164146659_g9uxhsQM",
+      "color": "#1090e0",
+      "type": "custom",
+      "orderindex": 1
+    },
+    "orderindex": "39908615.00000000000000000000000000000000",
+    "date_created": "1751951678138",
+    "date_updated": "1751951678138",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 95068912,
+      "username": "Dnyaneshwar Raut",
+      "color": "#455963",
+      "email": "dnyaneshwar.raut@block-synergy.com",
+      "profilePicture": null
+    },
+    "assignees": [],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 95068912,
+        "username": "Dnyaneshwar Raut",
+        "color": "#455963",
+        "initials": "DR",
+        "email": "dnyaneshwar.raut@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czjng4h",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901608930088",
+      "name": "Jumbo Private Network",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czjn656",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "create shell file for restart nginx if getting 5xx error",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "p90164146659_DCnaeiSB",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908608.00000000000000000000000000000000",
+    "date_created": "1751950715593",
+    "date_updated": "1751950774510",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 95068791,
+      "username": "Pranveer",
+      "color": "#622aea",
+      "email": "pranveer.singh@block-synergy.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 95068902,
+        "username": "Prajakta Sherje",
+        "color": "#1090e0",
+        "initials": "PS",
+        "email": "prajakta.sherje@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 95068791,
+        "username": "Pranveer",
+        "color": "#622aea",
+        "initials": "P",
+        "email": "pranveer.singh@block-synergy.com",
+        "profilePicture": null
+      },
+      {
+        "id": 95068902,
+        "username": "Prajakta Sherje",
+        "color": "#1090e0",
+        "initials": "PS",
+        "email": "prajakta.sherje@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czjn656",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609769177",
+      "name": "shell script for server monitor",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czjn5ut",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Create shell file for jumbochain.org and mainneet and testnet",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "p90164146659_DCnaeiSB",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908613.00018770000000000000000000000000",
+    "date_created": "1751950681141",
+    "date_updated": "1751950941159",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 95068791,
+      "username": "Pranveer",
+      "color": "#622aea",
+      "email": "pranveer.singh@block-synergy.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 95068902,
+        "username": "Prajakta Sherje",
+        "color": "#1090e0",
+        "initials": "PS",
+        "email": "prajakta.sherje@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 95068791,
+        "username": "Pranveer",
+        "color": "#622aea",
+        "initials": "P",
+        "email": "pranveer.singh@block-synergy.com",
+        "profilePicture": null
+      },
+      {
+        "id": 95068902,
+        "username": "Prajakta Sherje",
+        "color": "#1090e0",
+        "initials": "PS",
+        "email": "prajakta.sherje@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": "1752013800000",
+    "start_date": "1751927400000",
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czjn5ut",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609769177",
+      "name": "shell script for server monitor",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czjfqbb",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Smart Contract AI Generator",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "p90164146659_DCnaeiSB",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908154.11188981000000000000000000000000",
+    "date_created": "1751905069886",
+    "date_updated": "1751905812350",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 95068906,
+      "username": "MANAS",
+      "color": "#ff5251",
+      "email": "manas.katiyar@block-synergy.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 95068907,
+        "username": "Dhiraj Kumar",
+        "color": null,
+        "initials": "DK",
+        "email": "dhiraj.kumar@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 95068906,
+        "username": "MANAS",
+        "color": "#ff5251",
+        "initials": "M",
+        "email": "manas.katiyar@block-synergy.com",
+        "profilePicture": null
+      },
+      {
+        "id": 95068907,
+        "username": "Dhiraj Kumar",
+        "color": null,
+        "initials": "DK",
+        "email": "dhiraj.kumar@block-synergy.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czjfqbb",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901608930087",
+      "name": "Smart contract AI Generator",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czfcuhq",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Learning all app i.e. - Nginx, Sonarqube, Trivy, Jenkins",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "p90164146659_DCnaeiSB",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908532.00000000000000000000000000000000",
+    "date_created": "1751256412347",
+    "date_updated": "1751256448758",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 89095197,
+      "username": "Pranveer Singh",
+      "color": "#ee5e99",
+      "email": "pranveer.singh@digi195.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 89094920,
+        "username": "Prajakta Sherje",
+        "color": "#795548",
+        "initials": "PS",
+        "email": "prajakta.sherje@digi195.com",
+        "profilePicture": null
+      },
+      {
+        "id": 94997676,
+        "username": "Dhiraj.kumar",
+        "color": null,
+        "initials": "D",
+        "email": "dhiraj.kumar@digi195.com",
+        "profilePicture": "https://attachments.clickup.com/profilePictures/94997676_4Gs.jpg"
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": {
+      "color": "#6fddff",
+      "id": "3",
+      "orderindex": "3",
+      "priority": "normal"
+    },
+    "due_date": "1751495400000",
+    "start_date": "1751236200000",
+    "points": null,
+    "time_estimate": null,
+    "time_spent": 1270,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czfcuhq",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609564536",
+      "name": "CI/CD and Nginx",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czeat15",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Changes on Mainnet and Faucet",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "p90164146659_DCnaeiSB",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908496.00000000000000000000000000000000",
+    "date_created": "1750935767770",
+    "date_updated": "1750935767770",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 89094875,
+      "username": "monali mukul hoshing",
+      "color": "#1b5e20",
+      "email": "monali.hoshing@digi195.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 94996859,
+        "username": "tarush balodhi",
+        "color": "#afb42b",
+        "initials": "TB",
+        "email": "tarush.balodhi@digi195.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czeat15",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901608973444",
+      "name": "Explorer - Nodesync",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czbnt4c",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Wireframing of Web App",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "in progress",
+      "id": "sc901609315020_C5M8LE8E",
+      "color": "#5f55ee",
+      "type": "custom",
+      "orderindex": 1
+    },
+    "orderindex": "39908359.00006090000000000000000000000000",
+    "date_created": "1750315887654",
+    "date_updated": "1750319086377",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 89094875,
+      "username": "monali mukul hoshing",
+      "color": "#1b5e20",
+      "email": "monali.hoshing@digi195.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 89094875,
+        "username": "monali mukul hoshing",
+        "color": "#1b5e20",
+        "initials": "MH",
+        "email": "monali.hoshing@digi195.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czbnt4c",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609315020",
+      "name": "Supplychain",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czbn6dr",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Data not fetched using Device Id in case of bulk upload of data",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "p90164146659_DCnaeiSB",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908341.00000000000000000000000000000000",
+    "date_created": "1750313517279",
+    "date_updated": "1750313517279",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 89094869,
+      "username": "Founders founders",
+      "color": "#f57c01",
+      "email": "founders@digi195.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 89094888,
+        "username": "yash jain",
+        "color": "#388d3c",
+        "initials": "YJ",
+        "email": "yash.jain@digi195.com",
+        "profilePicture": null
+      },
+      {
+        "id": 89094921,
+        "username": "Manas Katiyar",
+        "color": "#0f9d9f",
+        "initials": "MK",
+        "email": "manas.katiyar@digi195.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 89094869,
+        "username": "Founders founders",
+        "color": "#f57c01",
+        "initials": "FF",
+        "email": "founders@digi195.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czbn6dr",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901608973512",
+      "name": "Klvin",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czbm78n",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Smart Contract not able to process more than 25 records at atime",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "p90164146659_DCnaeiSB",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908336.00000670000000000000000000000000",
+    "date_created": "1750309734466",
+    "date_updated": "1750309734466",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 89094869,
+      "username": "Founders founders",
+      "color": "#f57c01",
+      "email": "founders@digi195.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 89094888,
+        "username": "yash jain",
+        "color": "#388d3c",
+        "initials": "YJ",
+        "email": "yash.jain@digi195.com",
+        "profilePicture": null
+      },
+      {
+        "id": 89094921,
+        "username": "Manas Katiyar",
+        "color": "#0f9d9f",
+        "initials": "MK",
+        "email": "manas.katiyar@digi195.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [
+      {
+        "id": 89094869,
+        "username": "Founders founders",
+        "color": "#f57c01",
+        "initials": "FF",
+        "email": "founders@digi195.com",
+        "profilePicture": null
+      }
+    ],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czbm78n",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901608973512",
+      "name": "Klvin",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czbkurd",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "inventory trigger email",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "sc901609315020_L03JWMjX",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908335.00000000000000000000000000000000",
+    "date_created": "1750308545265",
+    "date_updated": "1750309102186",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 88998615,
+      "username": "abhishek ps",
+      "color": "#455963",
+      "email": "abhishek.ps@digi195.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 88998615,
+        "username": "abhishek ps",
+        "color": "#455963",
+        "initials": "AP",
+        "email": "abhishek.ps@digi195.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czbkurd",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609315020",
+      "name": "Supplychain",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czbku77",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "google and apple auth",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "sc901609315020_L03JWMjX",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908334.00000000000000000000000000000000",
+    "date_created": "1750308486799",
+    "date_updated": "1750309100267",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 88998615,
+      "username": "abhishek ps",
+      "color": "#455963",
+      "email": "abhishek.ps@digi195.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 88998615,
+        "username": "abhishek ps",
+        "color": "#455963",
+        "initials": "AP",
+        "email": "abhishek.ps@digi195.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czbku77",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609315020",
+      "name": "Supplychain",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czbku4u",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Two factor auth",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "sc901609315020_L03JWMjX",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908333.00000000000000000000000000000000",
+    "date_created": "1750308481311",
+    "date_updated": "1750309098708",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 88998615,
+      "username": "abhishek ps",
+      "color": "#455963",
+      "email": "abhishek.ps@digi195.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 88998615,
+        "username": "abhishek ps",
+        "color": "#455963",
+        "initials": "AP",
+        "email": "abhishek.ps@digi195.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czbku4u",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609315020",
+      "name": "Supplychain",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czbku23",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Inventory update-Auto algorithm",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "sc901609315020_L03JWMjX",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908332.00000000000000000000000000000000",
+    "date_created": "1750308474136",
+    "date_updated": "1750309097197",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 88998615,
+      "username": "abhishek ps",
+      "color": "#455963",
+      "email": "abhishek.ps@digi195.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 88998615,
+        "username": "abhishek ps",
+        "color": "#455963",
+        "initials": "AP",
+        "email": "abhishek.ps@digi195.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czbku23",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609315020",
+      "name": "Supplychain",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czbktw1",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "make Qr user customisable",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "sc901609315020_L03JWMjX",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908331.00000000000000000000000000000000",
+    "date_created": "1750308457931",
+    "date_updated": "1750309095582",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 88998615,
+      "username": "abhishek ps",
+      "color": "#455963",
+      "email": "abhishek.ps@digi195.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 88998615,
+        "username": "abhishek ps",
+        "color": "#455963",
+        "initials": "AP",
+        "email": "abhishek.ps@digi195.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czbktw1",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609315020",
+      "name": "Supplychain",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czbktn5",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "PO update",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "sc901609315020_L03JWMjX",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908330.00000000000000000000000000000000",
+    "date_created": "1750308434750",
+    "date_updated": "1750309092658",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 88998615,
+      "username": "abhishek ps",
+      "color": "#455963",
+      "email": "abhishek.ps@digi195.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 88998615,
+        "username": "abhishek ps",
+        "color": "#455963",
+        "initials": "AP",
+        "email": "abhishek.ps@digi195.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czbktn5",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609315020",
+      "name": "Supplychain",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czbkt4j",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Add quality assurance status anf full functionality",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "sc901609315020_L03JWMjX",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908329.00000000000000000000000000000000",
+    "date_created": "1750308386754",
+    "date_updated": "1750309090905",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 88998615,
+      "username": "abhishek ps",
+      "color": "#455963",
+      "email": "abhishek.ps@digi195.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 88998615,
+        "username": "abhishek ps",
+        "color": "#455963",
+        "initials": "AP",
+        "email": "abhishek.ps@digi195.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czbkt4j",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609315020",
+      "name": "Supplychain",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86czbkrqt",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Add Bulk Upload for All",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "to do",
+      "id": "sc901609315020_L03JWMjX",
+      "color": "#87909e",
+      "type": "open",
+      "orderindex": 0
+    },
+    "orderindex": "39908328.00000000000000000000000000000000",
+    "date_created": "1750308347381",
+    "date_updated": "1750309089364",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 88998615,
+      "username": "abhishek ps",
+      "color": "#455963",
+      "email": "abhishek.ps@digi195.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 88998615,
+        "username": "abhishek ps",
+        "color": "#455963",
+        "initials": "AP",
+        "email": "abhishek.ps@digi195.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86czbkrqt",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901609315020",
+      "name": "Supplychain",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86cz6pzf3",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Monitoring & working on to the training of solidity dataset",
+    "text_content": "Work on to monitor internodes, softnode, protojumbo, and jumboscan.\nWork on to train the solidity dataset which ensures that the output is getting come correctly.",
+    "description": "Work on to monitor internodes, softnode, protojumbo, and jumboscan.\nWork on to train the solidity dataset which ensures that the output is getting come correctly.",
+    "status": {
+      "status": "in progress",
+      "id": "p90164146659_g9uxhsQM",
+      "color": "#1090e0",
+      "type": "custom",
+      "orderindex": 1
+    },
+    "orderindex": "39908245.00009440000000000000000000000000",
+    "date_created": "1749131474341",
+    "date_updated": "1749183950379",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 94997676,
+      "username": "Dhiraj.kumar",
+      "color": null,
+      "email": "dhiraj.kumar@digi195.com",
+      "profilePicture": "https://attachments.clickup.com/profilePictures/94997676_4Gs.jpg"
+    },
+    "assignees": [
+      {
+        "id": 94997676,
+        "username": "Dhiraj.kumar",
+        "color": null,
+        "initials": "D",
+        "email": "dhiraj.kumar@digi195.com",
+        "profilePicture": "https://attachments.clickup.com/profilePictures/94997676_4Gs.jpg"
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": "1749096000000",
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86cz6pzf3",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901608930087",
+      "name": "Smart contract AI Generator",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86cz62gux",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "jumbopn cli",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "in progress",
+      "id": "p90164146659_g9uxhsQM",
+      "color": "#1090e0",
+      "type": "custom",
+      "orderindex": 1
+    },
+    "orderindex": "2.50000000000000000000000000000000",
+    "date_created": "1749015124764",
+    "date_updated": "1749788767460",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 94997673,
+      "username": "Dnyaneshwar Raut",
+      "color": "#5f7c8a",
+      "email": "dnyaneshwar.raut@digi195.com",
+      "profilePicture": null
+    },
+    "assignees": [],
+    "group_assignees": [],
+    "watchers": [],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86cz62gux",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901608930088",
+      "name": "Jumbo Private Network",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86cz61k4c",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Backend",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "in progress",
+      "id": "p90164146659_g9uxhsQM",
+      "color": "#1090e0",
+      "type": "custom",
+      "orderindex": 1
+    },
+    "orderindex": "2.00000000000000000000000000000000",
+    "date_created": "1749012183297",
+    "date_updated": "1749788762599",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 94997673,
+      "username": "Dnyaneshwar Raut",
+      "color": "#5f7c8a",
+      "email": "dnyaneshwar.raut@digi195.com",
+      "profilePicture": null
+    },
+    "assignees": [],
+    "group_assignees": [],
+    "watchers": [],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86cz61k4c",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901608930088",
+      "name": "Jumbo Private Network",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86cz61fcn",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Explorer Apis - Further Optimisation",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "in progress",
+      "id": "p90164146659_g9uxhsQM",
+      "color": "#1090e0",
+      "type": "custom",
+      "orderindex": 1
+    },
+    "orderindex": "39908178.00009970000000000000000000000000",
+    "date_created": "1749011930693",
+    "date_updated": "1749012138790",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 88998615,
+      "username": "abhishek ps",
+      "color": "#455963",
+      "email": "abhishek.ps@digi195.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 88998615,
+        "username": "abhishek ps",
+        "color": "#455963",
+        "initials": "AP",
+        "email": "abhishek.ps@digi195.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86cz61fcn",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901608973444",
+      "name": "Explorer - Nodesync",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86cz61f3j",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Nodesync taking 100% CPU - Need to optimise it",
+    "text_content": "",
+    "description": "",
+    "status": {
+      "status": "in progress",
+      "id": "p90164146659_g9uxhsQM",
+      "color": "#1090e0",
+      "type": "custom",
+      "orderindex": 1
+    },
+    "orderindex": "39908177.00001030000000000000000000000000",
+    "date_created": "1749011892636",
+    "date_updated": "1749012134895",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 88998615,
+      "username": "abhishek ps",
+      "color": "#455963",
+      "email": "abhishek.ps@digi195.com",
+      "profilePicture": null
+    },
+    "assignees": [
+      {
+        "id": 88998615,
+        "username": "abhishek ps",
+        "color": "#455963",
+        "initials": "AP",
+        "email": "abhishek.ps@digi195.com",
+        "profilePicture": null
+      }
+    ],
+    "group_assignees": [],
+    "watchers": [],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86cz61f3j",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901608973444",
+      "name": "Explorer - Nodesync",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86cz59zfr",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Task 1",
+    "text_content": null,
+    "description": null,
+    "status": {
+      "status": "in progress",
+      "id": "p90164146659_g9uxhsQM",
+      "color": "#1090e0",
+      "type": "custom",
+      "orderindex": 1
+    },
+    "orderindex": "39908150.00000000000000000000000000000000",
+    "date_created": "1748866707899",
+    "date_updated": "1748866707899",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 200538469,
+      "username": "admin",
+      "color": "",
+      "email": "operations@jumbochain.org",
+      "profilePicture": null
+    },
+    "assignees": [],
+    "group_assignees": [],
+    "watchers": [],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86cz59zfr",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901608930087",
+      "name": "Smart contract AI Generator",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  },
+  {
+    "id": "86cz59zfm",
+    "custom_id": null,
+    "custom_item_id": 0,
+    "name": "Frontend",
+    "text_content": "The user interface will let users register with a valid wallet on JumboChain. After registering, users must complete the KYC process. Once KYC is done, users can create their private network. They will specify the number of validators and soft nodes they want to set up. The backend service will generate network artifacts for them.\n\nWith these network artifacts, users can start their own private blockchain network based on the Proof of Authority consensus. Users have two ways to download the artifacts:\n\nFrom the website, which provides links to bundled archive files.\nIndividual node archives using a cli tool.\n\nEach node archive includes the Jumbo binary, genesis.json, password.txt, a node directory with a keystore, and files to start the node like Dockerfile, run.sh, and a systemd service file. Users can choose any method to start their nodes.\n\nAlso various guides to manage nodes and private network will be provided.",
+    "description": "The user interface will let users register with a valid wallet on JumboChain. After registering, users must complete the KYC process. Once KYC is done, users can create their private network. They will specify the number of validators and soft nodes they want to set up. The backend service will generate network artifacts for them.\n\nWith these network artifacts, users can start their own private blockchain network based on the Proof of Authority consensus. Users have two ways to download the artifacts:\n\nFrom the website, which provides links to bundled archive files.\nIndividual node archives using a cli tool.\n\nEach node archive includes the Jumbo binary, genesis.json, password.txt, a node directory with a keystore, and files to start the node like Dockerfile, run.sh, and a systemd service file. Users can choose any method to start their nodes.\n\nAlso various guides to manage nodes and private network will be provided.",
+    "status": {
+      "status": "in progress",
+      "id": "p90164146659_g9uxhsQM",
+      "color": "#1090e0",
+      "type": "custom",
+      "orderindex": 1
+    },
+    "orderindex": "-1.00000000000000000000000000000000",
+    "date_created": "1748866707806",
+    "date_updated": "1750310353851",
+    "date_closed": null,
+    "date_done": null,
+    "archived": false,
+    "creator": {
+      "id": 200538469,
+      "username": "admin",
+      "color": "",
+      "email": "operations@jumbochain.org",
+      "profilePicture": null
+    },
+    "assignees": [],
+    "group_assignees": [],
+    "watchers": [],
+    "checklists": [],
+    "tags": [],
+    "parent": null,
+    "top_level_parent": null,
+    "priority": null,
+    "due_date": null,
+    "start_date": null,
+    "points": null,
+    "time_estimate": null,
+    "custom_fields": [],
+    "dependencies": [],
+    "linked_tasks": [],
+    "locations": [],
+    "team_id": "90161057705",
+    "url": "https://app.clickup.com/t/86cz59zfm",
+    "sharing": {
+      "public": false,
+      "public_share_expires_on": null,
+      "public_fields": [
+        "assignees",
+        "priority",
+        "due_date",
+        "content",
+        "comments",
+        "attachments",
+        "customFields",
+        "subtasks",
+        "tags",
+        "checklists",
+        "coverimage"
+      ],
+      "token": null,
+      "seo_optimized": false
+    },
+    "permission_level": "create",
+    "list": {
+      "id": "901608930088",
+      "name": "Jumbo Private Network",
+      "access": true
+    },
+    "project": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "folder": {
+      "id": "90165331692",
+      "name": "Projects",
+      "hidden": false,
+      "access": true
+    },
+    "space": {
+      "id": "90164146659"
+    }
+  }
+]

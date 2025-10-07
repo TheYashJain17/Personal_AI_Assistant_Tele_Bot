@@ -63,6 +63,38 @@ interface DeleteRecurringTimeReminder extends Scenes.WizardSessionData{
 }
 
 
+export interface ClickUpUser {
+  id: number;
+  username: string;
+  email: string;
+}
+
+export interface ClickUpAssignee extends ClickUpUser {
+  color: string | null;
+  initials: string;
+  profilePicture: string | null;
+}
+
+export interface ClickUpProject {
+  id: string;
+  name: string;
+}
+
+export interface ClickUpTask {
+  id: string;
+  name: string;
+  creator: ClickUpUser;
+  assignees: ClickUpAssignee[];
+  project: ClickUpProject;
+  list: {
+    id: string;
+    name: string;
+  };
+  url: string;
+}
+
+
+
 export interface CreateOneTimeReminderContext extends Scenes.WizardContext<CreateOneTimeReminder>{};
 
 export interface CreateRecurringReminderContext extends Scenes.WizardContext<CreateRecurringReminder>{}

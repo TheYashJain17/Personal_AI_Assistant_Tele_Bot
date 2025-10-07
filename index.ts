@@ -12,6 +12,7 @@ import deleteOneTimeReminderWizard from "./src/utilities/commands/deleteOneTimeR
 import { getAllRecurringReminders } from "./controllers/recurringReminder.controller";
 import deleteRecurringReminderWizard from "./src/utilities/commands/deleteRecurringReminder";
 import { sceduleRecurringReminders } from "./src/utils/scheduleRecurringReminders";
+import { getClickUpTasks } from "./controllers/clickupTasks.controller";
 
 
 
@@ -36,6 +37,8 @@ bot?.command("start", async(ctx: Context) => {
     const allRecurringReminders = await getAllRecurringReminders(ctx?.from?.id?.toString() as string);
 
     console.log("All recurring reminders are", allRecurringReminders);
+
+    await getClickUpTasks();
 
     if(Array.isArray(allRecurringReminders) && allRecurringReminders?.length > 0 ){
 
