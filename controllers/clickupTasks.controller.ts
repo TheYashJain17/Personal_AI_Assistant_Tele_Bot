@@ -35,8 +35,8 @@ export const getClickUpTasks = async (): Promise<ClickupResponse[] | void> => {
 
                 return {
 
-                    project: task?.project,
-                    taskname: task?.name,
+                    project: task?.project?.name || "No Project Name",
+                    taskname: task?.name || "No Task Name",
                     assignees: task.assignees?.map((assignee) => (
 
                         {
@@ -47,25 +47,23 @@ export const getClickUpTasks = async (): Promise<ClickupResponse[] | void> => {
                         }
 
                     )),
-                    creator: task?.creator,
+                    creator: task?.creator || "Unknown Creator",
 
 
                 }
 
-            }else{
-
-                return {}
 
             }
 
+            return null;
+
+        }).filter((task) => task !== null)
 
 
-        }).filter(Boolean)
+        // console.log("The formatted data we are getting is", formattedData)
 
 
-
-
-        return formattedData as ClickupResponse[];
+        return formattedData as unknown as ClickupResponse[];
 
 
     } catch (error) {
