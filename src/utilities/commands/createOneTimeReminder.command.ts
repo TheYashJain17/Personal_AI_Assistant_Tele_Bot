@@ -3,38 +3,15 @@ import nodeSchedule from "node-schedule";
 import { Context, Scenes } from "telegraf";
 import { CreateOneTimeReminderContext } from "../../../types/types";
 import { addOneTimeReminderToDB, deleteOneTimeReminder } from "../../../controllers/onetimeReminder.controller";
+import { WizardContext } from "telegraf/typings/scenes";
+import extractText from "../../utils/extractTextForReminder";
 
 
 
 
 
 
-const _extractText = (message: string): string | null => {
 
-    try {
-
-        const parsedResults = chrono.parse(message as string);
-
-        const parsedData = parsedResults[0];
-
-        const parsedText = parsedData?.text;
-
-        const parsedIndex = parsedData?.index;
-
-        const beforeTimeText = message?.slice(0, parsedIndex);
-
-        const afterTimeText = message?.slice(parsedIndex + parsedText.length);
-
-        return `${beforeTimeText} ${afterTimeText?.trim()}`;
-
-    } catch (error) {
-
-        console.log(error);
-        return null;
-
-    }
-
-}
 
 
 
@@ -60,7 +37,7 @@ const createOneTimeReminderWizard = new Scenes.WizardScene<CreateOneTimeReminder
 
         const now = new Date();
 
-        const extractedText = _extractText(command);
+        const extractedText = extractText(command);
         const extractedTime = chrono.parseDate(command as string, now);
 
         if (!extractedText) {
@@ -95,18 +72,25 @@ const createOneTimeReminderWizard = new Scenes.WizardScene<CreateOneTimeReminder
 
         console.log("The extracted Time we are getting is", extractedTime);
 
-        const currentTimeInMinutes = new Date().getMinutes();
+        // const currentTimeInMinutes = new Date().getMinutes();
 
-        const currentTime = new Date().getTime();
+        // const currentTime = new Date().getTime();
 
-        console.log("The current time in minutes is", currentTimeInMinutes);
-        console.log("The current time is", currentTime);
+        // console.log("The current time in minutes is", currentTimeInMinutes);
+        // console.log("The current time is", currentTime);
 
         nodeSchedule.scheduleJob(extractedTime, async () => {
 
             ctx.sendMessage(`Sir, Its Time For ${cleanedUpText}`);
 
-            await deleteOneTimeReminder(cleanedUpText);
+            // await deleteOneTimeReminder(cleanedUpText);
+
+            await (ctx as WizardContext).scene.enter("reschedulereminder-wizard", {
+
+                reminderId: addedReminder?._id,
+                reminderText: cleanedUpText,
+
+            })
 
         })
 

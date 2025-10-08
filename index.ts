@@ -13,13 +13,14 @@ import { getAllRecurringReminders } from "./controllers/recurringReminder.contro
 import deleteRecurringReminderWizard from "./src/utilities/commands/deleteRecurringReminder";
 import { sceduleRecurringReminders } from "./src/utils/scheduleRecurringReminders";
 import { getClickUpTasks } from "./controllers/clickupTasks.controller";
+import rescheduleReminder from "./src/utilities/commands/rescheduleReminder.command";
 
 
 
 config();
 
 const bot = new Telegraf(process.env.TELEGRAM_BOT_API as string);
-const stage = new Scenes.Stage([createOneTimeReminderWizard, createRecurringReminderWizard, deleteOneTimeReminderWizard, deleteRecurringReminderWizard] as unknown as Scenes.BaseScene<Scenes.WizardContext<any>>[]) ;
+const stage = new Scenes.Stage([createOneTimeReminderWizard, createRecurringReminderWizard, deleteOneTimeReminderWizard, deleteRecurringReminderWizard, rescheduleReminder] as unknown as Scenes.BaseScene<Scenes.WizardContext<any>>[]) ;
 // const stage = new Scenes.Stage([deleteOneTimeReminderWizard, deleteRecurringReminderWizard]);
 
 bot.use(session());

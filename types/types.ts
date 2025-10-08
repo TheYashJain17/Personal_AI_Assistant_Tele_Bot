@@ -62,6 +62,12 @@ interface DeleteRecurringTimeReminder extends Scenes.WizardSessionData {
 
 }
 
+interface RescheduleReminder extends Scenes.WizardSessionData{
+
+    reschedule_time: string;
+
+}
+
 
 export interface ClickUpUser {
   id: number;
@@ -113,3 +119,4 @@ export interface CreateRecurringReminderContext extends Scenes.WizardContext<Cre
 
 export interface DeleteOneTimeReminderContext extends Scenes.WizardContext<DeleteOneTimeReminder> { }
 export interface DeleteRecurringTimeReminderContext extends Scenes.WizardContext<DeleteRecurringTimeReminder> { }
+export interface RescheduleReminderContext extends Scenes.WizardContext<RescheduleReminder> { }
