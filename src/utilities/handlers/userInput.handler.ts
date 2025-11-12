@@ -1,13 +1,12 @@
-import { Context, Scenes, Telegraf } from "telegraf";
+import { Context, Telegraf } from "telegraf";
 // import { createOneTimeReminder } from "../commands/createOneTimeReminder.command";
 // import { createRecurringReminder } from "../commands/createRecurringReminder.command";
 import { WizardContext } from "telegraf/typings/scenes";
-import { deleteOneTimeReminder, getAllOneTimeRemindersForAUser } from "../../../controllers/onetimeReminder.controller";
-import { deleteRecurringReminder, getAllRecurringReminders } from "../../../controllers/recurringReminder.controller";
+import getFilteredData from "../commands/checkingRawData";
+import { activeReminderWindows } from "../commands/createOneTimeReminder.command";
+import getAllClickUpTasksForUser from "../commands/getAllClickUpTasksForUser.command";
 import getAllOneTimeRemindersForUser from "../commands/getAllOneTimeRemindersForUser.command";
 import getAllRecurringRemindersForUser from "../commands/getAllRecurringRemindersForUser.command";
-import getFilteredData from "../commands/checkingRawData";
-import getAllClickUpTasksForUser from "../commands/getAllClickUpTasksForUser.command";
 
 const userInputHandler = async(bot: Telegraf): Promise<void> => {
 
@@ -17,7 +16,24 @@ const userInputHandler = async(bot: Telegraf): Promise<void> => {
 
         const userId = ctx?.from?.id;
 
-        console.log("the user input i am getting is", userInput)
+        console.log("the user input i am getting is", userInput)    
+        
+        for (const [key, value] of activeReminderWindows.entries()) {
+        if (key.startsWith(userId?.toString() as string)) {
+           
+            clearTimeout(value.timeout);
+            activeReminderWindows.delete(key);  
+
+            const [, reminderId] = key.split("_");
+ 
+            await (ctx as WizardContext).scene.enter("reschedulereminder-wizard", {
+                reminderId,
+                reminderText: value.reminderText,
+            });
+
+            return;
+        }
+    }
 
         if(userInput === "/remindMe"){
 

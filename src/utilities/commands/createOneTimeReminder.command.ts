@@ -11,7 +11,8 @@ import extractText from "../../utils/extractTextForReminder";
 
 
 
-
+// activeReminderStore.ts
+export const activeReminderWindows = new Map<string, { timeout: NodeJS.Timeout, reminderText: string }>();
 
 
 
@@ -31,7 +32,11 @@ const createOneTimeReminderWizard = new Scenes.WizardScene<CreateOneTimeReminder
 
         ctx.wizard.state.command = ctx.message!.text;
 
+        const userId = ctx.from?.id;
+
         const { command } = ctx.wizard.state;
+
+
 
         console.log("the command i am getting is", command)
 
@@ -72,25 +77,20 @@ const createOneTimeReminderWizard = new Scenes.WizardScene<CreateOneTimeReminder
 
         console.log("The extracted Time we are getting is", extractedTime);
 
-        // const currentTimeInMinutes = new Date().getMinutes();
-
-        // const currentTime = new Date().getTime();
-
-        // console.log("The current time in minutes is", currentTimeInMinutes);
-        // console.log("The current time is", currentTime);
-
         nodeSchedule.scheduleJob(extractedTime, async () => {
 
             ctx.sendMessage(`Sir, Its Time For ${cleanedUpText}`);
 
-            // await deleteOneTimeReminder(cleanedUpText);
+            const currentTimeInMinutes = Math.floor(new Date().getTime() / 60000);
+            const futureTimeInMinutes = currentTimeInMinutes + 2;
+            const reminderKey = `${userId}_${addedReminder?._id}`;
 
-            await (ctx as WizardContext).scene.enter("reschedulereminder-wizard", {
+            const timeout = setTimeout(async () => {
+                await deleteOneTimeReminder(cleanedUpText);
+                activeReminderWindows.delete(reminderKey);
+            }, 2 * 60 * 1000);
 
-                reminderId: addedReminder?._id,
-                reminderText: cleanedUpText,
-
-            })
+            activeReminderWindows.set(reminderKey, { timeout, reminderText: cleanedUpText });
 
         })
 
