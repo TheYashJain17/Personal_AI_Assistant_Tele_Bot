@@ -97,6 +97,7 @@ export interface ClickUpTask {
     name: string;
   };
   url: string;
+  date_created:string
 }
 
 export interface ClickupResponse {
@@ -108,6 +109,7 @@ export interface ClickupResponse {
     assigneeEmail: string;
   }[];
   creator: ClickUpUser;
+  createdAt:string;
 
 }
 

@@ -25,7 +25,7 @@ export const getClickUpTasks = async (): Promise<ClickupResponse[] | void> => {
 
         const formattedData = clickupTasksData?.map((task: ClickUpTask) => {
 
-            // console.log("The assignees we are getting are", task.assignees);
+            // console.log("The assignees we are getting are", task?.date_created);
 
             const personalisedTasks = task?.assignees?.filter((assginee) => assginee?.username?.toLowerCase().includes("yash"));
 
@@ -48,6 +48,7 @@ export const getClickUpTasks = async (): Promise<ClickupResponse[] | void> => {
 
                     )),
                     creator: task?.creator || "Unknown Creator",
+                    createdAt: task?.date_created
 
 
                 }
