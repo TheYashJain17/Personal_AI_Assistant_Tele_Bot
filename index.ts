@@ -14,6 +14,8 @@ import deleteRecurringReminderWizard from "./src/utilities/commands/deleteRecurr
 import { sceduleRecurringReminders } from "./src/utils/scheduleRecurringReminders";
 import { getClickUpTasks } from "./controllers/clickupTasks.controller";
 import rescheduleReminder from "./src/utilities/commands/rescheduleReminder.command";
+import nodeCron from "node-cron";
+import getAllClickUpTasksForUser from "./src/utilities/commands/getAllClickUpTasksForUser.command";
 
 
 
@@ -25,6 +27,8 @@ const stage = new Scenes.Stage([createOneTimeReminderWizard, createRecurringRemi
 
 bot.use(session());
 bot.use(stage.middleware() as unknown as Middleware<Context>);
+
+
 
 bot?.command("start", async(ctx: Context) => {
 
@@ -44,6 +48,13 @@ bot?.command("start", async(ctx: Context) => {
         await sceduleRecurringReminders(allRecurringReminders, ctx);
 
     }
+
+        nodeCron.schedule("*/60 * * * *", async() => {
+
+        await getAllClickUpTasksForUser(ctx);
+
+    })
+
 
     // console.log("The Registerred user is", user);
  

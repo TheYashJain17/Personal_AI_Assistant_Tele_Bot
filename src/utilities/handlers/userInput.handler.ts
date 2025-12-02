@@ -7,6 +7,8 @@ import { activeReminderWindows } from "../commands/createOneTimeReminder.command
 import getAllClickUpTasksForUser from "../commands/getAllClickUpTasksForUser.command";
 import getAllOneTimeRemindersForUser from "../commands/getAllOneTimeRemindersForUser.command";
 import getAllRecurringRemindersForUser from "../commands/getAllRecurringRemindersForUser.command";
+import nodeCron from "node-cron";
+
 
 const userInputHandler = async(bot: Telegraf): Promise<void> => {
 
@@ -15,6 +17,8 @@ const userInputHandler = async(bot: Telegraf): Promise<void> => {
         const userInput = ctx?.text;
 
         const userId = ctx?.from?.id;
+
+        // userChatId = userId as number;
 
         console.log("the user input i am getting is", userInput)    
         
@@ -69,6 +73,7 @@ const userInputHandler = async(bot: Telegraf): Promise<void> => {
 
         } else if (userInput === "/getMyClickupTasks"){
 
+            // await getAllClickUpTasksForUser(bot, userChatId);
             await getAllClickUpTasksForUser(ctx);
             return;
 
@@ -76,6 +81,9 @@ const userInputHandler = async(bot: Telegraf): Promise<void> => {
 
     })
 
+
+
 }
+
 
 export default userInputHandler;    

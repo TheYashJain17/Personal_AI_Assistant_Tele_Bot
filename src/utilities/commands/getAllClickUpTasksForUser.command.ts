@@ -1,15 +1,19 @@
-import { Context } from "telegraf";
+import { Context, Telegraf } from "telegraf";
 import { getClickUpTasks } from "../../../controllers/clickupTasks.controller";
 
 const getAllClickUpTasksForUser = async (ctx: Context): Promise<void> => {
+// const getAllClickUpTasksForUser = async (bot: Telegraf, userId: number): Promise<void> => {
 
     try {
+
+        // if(!userId) return;
 
         const allClickupTasks = await getClickUpTasks();
 
         if (!allClickupTasks) {
 
             await ctx.reply("There are no click up tasks for you");
+            // await bot.telegram.sendMessage(userId, "There are no click up tasks for you");
             return;
 
         }
@@ -46,6 +50,7 @@ ${assigneesStr ? `👥 Assigned To:\n ${assigneesStr}` : ""}
 
 
             await ctx?.reply(message)
+            // await bot.telegram.sendMessage(userId, message)
 
     } catch (error) {
 
