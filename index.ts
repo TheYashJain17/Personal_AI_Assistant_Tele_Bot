@@ -16,6 +16,8 @@ import { getClickUpTasks } from "./controllers/clickupTasks.controller";
 import rescheduleReminder from "./src/utilities/commands/rescheduleReminder.command";
 import nodeCron from "node-cron";
 import getAllClickUpTasksForUser from "./src/utilities/commands/getAllClickUpTasksForUser.command";
+import { getAllOneTimeRemindersForAUser } from "./controllers/onetimeReminder.controller";
+import { scehduleOneTimeReminders } from "./src/utils/scheduleOneTimeReminders";
 
 
 
@@ -35,19 +37,23 @@ bot?.command("start", async(ctx: Context) => {
     const commands: string[] = ["/remindMe", "/remindMeAgain", "/deleteOneTimeReminder", "/deleteRecurringReminder", "/getMyClickupTasks"];
     // const commands: string[] = ["/deleteOneTimeReminder", "/deleteRecurringReminder"];
     
-    console.log("the context we are getting is", ctx.from);
+    // console.log("the context we are getting is", ctx.from);
 
     const user: UserSchema = await addUserToDB(ctx.from?.first_name as string, ctx.from?.username as string , ctx.from?.id?.toString() as string) as UserSchema;
 
     const allRecurringReminders = await getAllRecurringReminders(ctx?.from?.id?.toString() as string);
 
-    console.log("All recurring reminders are", allRecurringReminders);
+    // console.log("All recurring reminders are", allRecurringReminders);
 
-    if(Array.isArray(allRecurringReminders) && allRecurringReminders?.length > 0 ){
+        if(!allRecurringReminders){
+
+            throw new Error("There are no recurring reminders");
+
+        }
 
         await sceduleRecurringReminders(allRecurringReminders, ctx);
 
-    }
+        await scehduleOneTimeReminders(ctx);
 
         nodeCron.schedule("*/60 * * * *", async() => {
 

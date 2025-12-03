@@ -1,4 +1,4 @@
-const extractOneTimeCron = (text: string): string | null => {
+export const extractTimeFromOneTimeReminder = (text: string): string | null => {
   const lower = text.toLowerCase().trim();
 
   const monthMap: { [key: string]: number } = {
@@ -17,22 +17,29 @@ const extractOneTimeCron = (text: string): string | null => {
   };
 
 
-  const naturalMatch = lower.match(
-    /(today|tomorrow|next\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday))\s+at\s+(\d{1,2})(?::(\d{2}))?\s*(am|pm)/
-  );
+const naturalMatch = lower.match(
+  /(today|tomorrow|day\s*after\s*tomorrow|next\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday))\s+(?:at\s*)?(\d{1,2})(?::(\d{2}))?\s*(am|pm)/
+);
 
-  if (naturalMatch) {
+if (naturalMatch) {
     let baseDate = new Date();
     const keyword = naturalMatch[1];
 
-    if (keyword === "tomorrow") {
-      baseDate.setDate(baseDate.getDate() + 1);
-    } else if (keyword.startsWith("next")) {
-      const targetDay = ["sunday","monday","tuesday","wednesday","thursday","friday","saturday"]
-        .indexOf(naturalMatch[2]);
-      let diff = (targetDay - baseDate.getDay() + 7) % 7;
-      if (diff === 0) diff = 7;
-      baseDate.setDate(baseDate.getDate() + diff);
+    if (keyword === "today") {
+        // no change
+    }
+    else if (keyword === "tomorrow") {
+        baseDate.setDate(baseDate.getDate() + 1);
+    }
+    else if (/day\s*after\s*tomorrow/.test(keyword)) {
+        baseDate.setDate(baseDate.getDate() + 2);
+    }
+    else if (keyword.startsWith("next")) {
+        const targetDay = ["sunday","monday","tuesday","wednesday","thursday","friday","saturday"]
+            .indexOf(naturalMatch[2]);
+        let diff = (targetDay - baseDate.getDay() + 7) % 7;
+        if (diff === 0) diff = 7;
+        baseDate.setDate(baseDate.getDate() + diff);
     }
 
     let hour = parseInt(naturalMatch[3]);
@@ -43,7 +50,8 @@ const extractOneTimeCron = (text: string): string | null => {
     if (ampm === "am" && hour === 12) hour = 0;
 
     return `${minute} ${hour} ${baseDate.getDate()} ${baseDate.getMonth() + 1} *`;
-  }
+}
+
 
  
   const textualMatch = lower.match(

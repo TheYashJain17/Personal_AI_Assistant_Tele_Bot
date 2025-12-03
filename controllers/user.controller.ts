@@ -15,7 +15,7 @@ export const addUserToDB = async(first_name: string, username: string, tele_id: 
 
         await user.save();
 
-        console.log("the user getting saved is", user);
+        // console.log("the user getting saved is", user);
 
         return user;
 

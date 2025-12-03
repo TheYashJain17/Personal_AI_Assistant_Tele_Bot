@@ -2,6 +2,8 @@ import { Context } from "telegraf";
 import { getAllOneTimeRemindersForAUser } from "../../../controllers/onetimeReminder.controller";
 import { OneTimeReminderSchema } from "../../../types/types";
 
+import cronstrue from "cronstrue";
+
 const getAllOneTimeRemindersForUser = async(ctx: Context): Promise<void> => {
 
     try {
@@ -21,13 +23,13 @@ const getAllOneTimeRemindersForUser = async(ctx: Context): Promise<void> => {
             return {
 
                 message: oneTimeReminder?.reminder_message,
-                reminderTime: oneTimeReminder?.reminder_time
+                reminderTime: cronstrue.toString(oneTimeReminder?.reminder_time, {verbose: true})
 
             }
 
         })
 
-        console.log("The configured reminders are", configuredOneTimeReminders);
+        // console.log("The configured reminders are", configuredOneTimeReminders);
 
         await ctx?.reply(`Your One Time Reminders Are\n\n${configuredOneTimeReminders?.map((configuredReminder) => `Message: ${configuredReminder?.message}\nReminderTime: ${configuredReminder?.reminderTime}`)?.join("\n\n")}`)
         

@@ -69,7 +69,7 @@ export const getAllOneTimeRemindersForAUser = async(tele_id: string): Promise<On
 
         }
 
-        console.log("The exsisting user we are getting is ", existingUser);
+        // console.log("The exsisting user we are getting is ", existingUser);
 
         
         if(!existingUser?.oneTimeReminders || existingUser?.oneTimeReminders?.length <= 0){

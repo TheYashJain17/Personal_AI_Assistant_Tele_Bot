@@ -6,7 +6,7 @@ export const sceduleRecurringReminders = async(recurringReminders: RecurringRemi
 
     try {
         
-        if(recurringReminders?.length <=0 || !recurringReminders){
+        if(recurringReminders?.length ===0 || !recurringReminders){
 
             throw new Error("There are no recurring reminders for the user");
 

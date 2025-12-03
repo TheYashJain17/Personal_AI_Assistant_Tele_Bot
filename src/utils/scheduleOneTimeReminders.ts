@@ -14,7 +14,7 @@ export const scehduleOneTimeReminders = async(ctx: Context): Promise<void> => {
 
         }
 
-        console.log("All one time reminders are",allOneTimeReminders);
+        // console.log("All one time reminders are",allOneTimeReminders);
 
         for(let i=0; i < allOneTimeReminders?.length; i++){
 
@@ -26,6 +26,9 @@ export const scehduleOneTimeReminders = async(ctx: Context): Promise<void> => {
             })
 
         }
+
+        console.log("All Onetime Reminders has been scheduled successfully");
+
 
     } catch (error) {
 

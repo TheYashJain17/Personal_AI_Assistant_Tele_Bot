@@ -5,6 +5,7 @@ import { CreateOneTimeReminderContext } from "../../../types/types";
 import { addOneTimeReminderToDB, deleteOneTimeReminder } from "../../../controllers/onetimeReminder.controller";
 import { WizardContext } from "telegraf/typings/scenes";
 import extractText from "../../utils/extractTextForReminder";
+import { extractTimeFromOneTimeReminder } from "../../utils/extractTimeForOneTimeReminder";
 
 
 
@@ -43,7 +44,12 @@ const createOneTimeReminderWizard = new Scenes.WizardScene<CreateOneTimeReminder
         const now = new Date();
 
         const extractedText = extractText(command);
-        const extractedTime = chrono.parseDate(command as string, now);
+        // const extractedTime = chrono.parseDate(command as string, now);
+
+        const extractedTime = extractTimeFromOneTimeReminder(command);
+
+        console.log("The extracted time i am getting is", extractedTime)
+
 
         if (!extractedText) {
 
